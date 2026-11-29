@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-11-29T01:32:11.251439+00:00",
+  "updatedAt": "2026-11-29T09:54:33.516600+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T09:43:00+00:00",
+      "title": "ローカルでAIを実行するためのllama.cppをAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」",
+      "description": "AI推論エンジン「llama.cpp」をAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」が話題となっています。続きを読む...",
+      "url": "https://gigazine.net/news/20261129-llama-cpp-rdna-boosts/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T06:00:00+00:00",
+      "title": "Appleがチリの国家経済検察庁から最大12.7兆円超の罰金とApp Storeの全面的な見直しを迫られる可能性",
+      "description": "日本の公正取引委員会に相当する公的調査機関であるチリの 国家経済検察庁(Fiscalía Nacional Económica：FNE)が、AppleがiOSアプリの配信およびアプリ内課金において支配的な地位を濫用しているとして、独占禁止法違反訴訟を起こしました。Appleは最大8000万ドル(約12兆7600億円)の罰金を科される可能性があります。続きを読",
+      "url": "https://gigazine.net/news/20261129-apple-faces-80-million-fine-app-store-chile/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T03:00:00+00:00",
+      "title": "無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応",
+      "description": "YouTubeやインターネットラジオ、および手元の音楽ファイルを併用していると音源ごとにアプリを切り替える手間がかかります。そこでRust製でストリーミング再生時のメインメモリ消費を約78MBに抑え、YouTube・ローカルファイル・3万局以上のインターネットラジオに加えてSpotify Premiumのネイティブストリーミング再生まで1つのキューで扱える無",
+      "url": "https://gigazine.net/news/20261129-spotatui/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -74,41 +104,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T03:00:00+00:00",
-      "title": "リモートワークをすると1日あたり「21分」の運動時間を失うという研究結果",
-      "description": "リモートワークをすると朝晩の通勤やオフィスビル内の移動がなくなるため、オフィスに出勤する時より仕事がはかどるという人もいるはず。その一方で、リモートワークによって日々の運動時間が大きく減ってしまう可能性があるとの研究結果が発表されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261128-remote-work-costs-21-minutes-exercise/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T01:35:00+00:00",
-      "title": "AppleのiPhoneは中国最大のネット通販セールイベントで最も売れたスマホ10機種のうち6機種を占める",
-      "description": "11月11日は中国では独身の日として知られており、現在は世界最大級のネット通販セールイベントとして広まっています。そんな独身の日に、中国ではAppleのiPhoneがよく売れたことが調査企業Counterpoint Researchの調査で明らかになりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261128-china-double-11-iphone-domination/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-11-28T01:00:00+00:00",
       "title": "そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？ 8年続いたバースデークラブ終了の理由を社長に聞いた",
       "description": "ゆで太郎システムは、個人情報の漏えいリスクを理由に、約4000人が登録する「バースデークラブ」の終了を決めた。8年続けた制度を廃止する理由や、個人情報を持たずに顧客との関係を築く戦略を社長に聞いた。",
       "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T01:00:00+00:00",
-      "title": "人類は350年前にどうやって「光にも速さがある」と気づいたのか？",
-      "description": "光の速さは真空中で秒速約30万kmであることが知られていますが、光が移動するのに時間がかかることが観測によって初めて実証されたのは1676年のことです。現代のような精密な測定機器が存在しなかった350年前に、デンマークの天文学者であるオーレ・レーマーがどのようにして光の速さが有限であることを突き止めたのかについて、科学メディアのScience Norwayが",
-      "url": "https://gigazine.net/news/20261128-light-speed-discovered-350-years-ago/",
       "visual": "ai"
     },
     {
