@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-11-29T09:54:33.516600+00:00",
+  "updatedAt": "2026-11-29T18:32:42.654338+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T14:59:00+00:00",
+      "title": "Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー",
+      "description": "2026年8月にGoogleが発表した初の純正トラッカータグ「Google Pixel Tag」が2026年11月12日から日本でも発売されているので、実際にどんな端末なのか触ってみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261129-google-pixel-tag/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T13:00:00+00:00",
+      "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性",
+      "description": "閉塞性睡眠時無呼吸症候群(OSA)は睡眠中に気道が狭くなったり完全にふさがったりすることで、一時的に呼吸が止まる病気です。そんな睡眠時無呼吸症候群を治療することで、男性の「精子の質」が改善される可能性があるとの研究結果が発表されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T11:00:00+00:00",
+      "title": "無料でお得なミニPCを自動的に発見できる「Mini PC Finder」",
+      "description": "「Mini PC Finder」はAmazon・Newegg・Best Buy・eBayといった主要なオンラインストアで販売されているミニPCの最安値情報を集約し、提供するウェブサイトです。ゲーミング・ホームオフィス・Plexサーバー・ホームラボなど、多様な用途に最適なミニPCを見つけ出すことを目的としています。続きを読む...",
+      "url": "https://gigazine.net/news/20261129-mini-pc-finder/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T10:30:00+00:00",
+      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+      "description": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」",
+      "url": "https://gigazine.net/news/20261129-ai-shortcut/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -59,46 +99,6 @@
       "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
       "description": "動画のサムネイルや記事の見出しに誇張した表現や誤解を招くようなフレーズを入れる「クリックベイト」は、再生数やアクセス数を増やすためにしばしば用いられます。しかし、若いSNSユーザーはクリックベイトに引きつけられなくなっており、正しい情報を発信していたとしてもクリックベイトが原因で敬遠される可能性があるという研究結果が示されました。続きを読む...",
       "url": "https://gigazine.net/news/20261128-clickbait-paradox/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T11:46:00+00:00",
-      "title": "『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw",
-      "description": "2027年1月15日(金)から劇場公開となる『機動戦士ガンダムSEED FREEDOM ZERO』の本予告映像がYouTubeで公開されました。2024年に公開された映画『機動戦士ガンダムSEED FREEDOM』につながる前日譚で、主題歌とエンディングテーマはそれぞれ前作に引き続き西川貴教 with t.komuroとSee-Sawが担当します。続きを読む",
-      "url": "https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T10:00:00+00:00",
-      "title": "組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」",
-      "description": "組み立て済みPCの購入を検討する際、購入の決め手となる指標の一つに「パーツの合計価格から見てお買い得かどうか」があります。「PC Deal Check」は購入予定のPCが適正価格で提示されているかを、専門知識がなくても手軽に判断できるサイトです。続きを読む...",
-      "url": "https://gigazine.net/news/20261128-pc-deal-check/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T09:35:00+00:00",
-      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
-      "description": "「Google Fitbit Edge」は多機能スマートウォッチ「Google Pixel Watch」と画面なしスマートトラッカー「Google Fitbit Air」の中間的な立ち位置の製品として開発されたスマートウォッチです。そんなGoogle Fitbit Edgeを1カ月以上にわたって着用し続けたので、使用感をまとめました。続きを読む...",
-      "url": "https://gigazine.net/news/20261128-google-fitbit-edge-review/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T09:00:00+00:00",
-      "title": "無料で使えるブラウザベースのファイルマネージャー「FileBrowser Quantum」、超高速検索・複数ユーザー管理・アクセス制御・期限やパスワード付き共有・ファイルプレビュー・編集などができてローカルでセルフホスト可能",
-      "description": "保存したファイルが増えていくと目的のファイルを探し出すだけでなく、内容を確認して別のユーザーに共有する作業にも手間がかかります。そこで、インデックスを使った高速検索や画像・動画・文書のプレビュー、パスワードや有効期限付きのファイル共有などに対応した無料のファイルマネージャーが「FileBrowser Quantum」です。ブラウザからどのような操作ができるの",
-      "url": "https://gigazine.net/news/20261128-filebrowser-quantum/",
       "visual": "ai"
     },
     {
