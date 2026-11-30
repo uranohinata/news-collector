@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-11-29T18:32:42.654338+00:00",
+  "updatedAt": "2026-11-30T01:08:19.526699+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-30T01:00:00+00:00",
+      "title": "AI利用を禁止しているオープンソースプロジェクトがわかる「Open Source Says No」",
+      "description": "AIがソフトウェア開発の助けになる事例がある一方で、低品質なコードが出力されるケースもあり、多くのユーザーが関与するオープンソースプロジェクトでは対応に苦労しているケースがあります。中にはAI利用を禁止しているプロジェクトもあり、「Open Source Says No」がAI禁止のオープンソースプロジェクトをまとめています。続きを読む...",
+      "url": "https://gigazine.net/news/20261130-open-source-says-no/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-30T00:00:00+00:00",
+      "title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
+      "description": "お気に入りの写真や絵画を部屋に飾りたいと思っても、写真を印刷したり額縁の中身を入れ替えたりするのは意外と手間がかかるもの。スマートホーム製品を展開するSwitchBotから登場した「SwitchBot AIアートキャンバス2」はフルカラーE-Inkディスプレイを採用した充電式のアートフレームで、世界の名画やスマートフォンで撮影した写真やAIで生成したアートを",
+      "url": "https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-11-29T23:13:17+00:00",
+      "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+      "description": "性別、生年月と、別の文字列に変換したメールアドレス・電話番号が漏えいしたという。",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-11-29T22:47:37+00:00",
+      "title": "老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出",
+      "description": "同社のデータ分析基盤を経由し、データが外部に持ち出されたという。",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-11-29T21:00:00+00:00",
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "description": "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。続きを読む...",
+      "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -56,8 +106,8 @@
       "key": "technology",
       "source": "GIGAZINE",
       "time": "2026-11-29T06:00:00+00:00",
-      "title": "Appleがチリの国家経済検察庁から最大12.7兆円超の罰金とApp Storeの全面的な見直しを迫られる可能性",
-      "description": "日本の公正取引委員会に相当する公的調査機関であるチリの 国家経済検察庁(Fiscalía Nacional Económica：FNE)が、AppleがiOSアプリの配信およびアプリ内課金において支配的な地位を濫用しているとして、独占禁止法違反訴訟を起こしました。Appleは最大8000万ドル(約12兆7600億円)の罰金を科される可能性があります。続きを読",
+      "title": "Appleがチリの国家経済検察庁から最大128億円超の罰金とApp Storeの全面的な見直しを迫られる可能性",
+      "description": "日本の公正取引委員会に相当する公的調査機関であるチリの 国家経済検察庁(Fiscalía Nacional Económica：FNE)が、AppleがiOSアプリの配信およびアプリ内課金において支配的な地位を濫用しているとして、独占禁止法違反訴訟を起こしました。Appleは最大8000万ドル(約128億円)の罰金を科される可能性があります。続きを読む...",
       "url": "https://gigazine.net/news/20261129-apple-faces-80-million-fine-app-store-chile/",
       "visual": "ai"
     },
@@ -69,36 +119,6 @@
       "title": "無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応",
       "description": "YouTubeやインターネットラジオ、および手元の音楽ファイルを併用していると音源ごとにアプリを切り替える手間がかかります。そこでRust製でストリーミング再生時のメインメモリ消費を約78MBに抑え、YouTube・ローカルファイル・3万局以上のインターネットラジオに加えてSpotify Premiumのネイティブストリーミング再生まで1つのキューで扱える無",
       "url": "https://gigazine.net/news/20261129-spotatui/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-29T00:00:00+00:00",
-      "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
-      "description": "人間の身長は遺伝的な要因だけでなく、成長期の栄養状態や健康状態にも左右されるため、過去の人々の生活水準を知る手がかりとなります。ドイツのテュービンゲン大学やマックス・プランク地球人類学研究所などの研究チームが、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析し、約7000年間にわたる人間の身長の変化と経済発展の関係を明らかにしました",
-      "url": "https://gigazine.net/news/20261129-japanese-height-history/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T23:00:00+00:00",
-      "title": "化学者が消えるタトゥーを考案",
-      "description": "UVライトを当てると浮かび上がり、UVライトを消してもしばらく見え続けるという「一定時間で消えるタトゥー」用のインクが開発されました。タトゥーのほか医療用途への応用も考えられています。続きを読む...",
-      "url": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-28T12:30:00+00:00",
-      "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
-      "description": "動画のサムネイルや記事の見出しに誇張した表現や誤解を招くようなフレーズを入れる「クリックベイト」は、再生数やアクセス数を増やすためにしばしば用いられます。しかし、若いSNSユーザーはクリックベイトに引きつけられなくなっており、正しい情報を発信していたとしてもクリックベイトが原因で敬遠される可能性があるという研究結果が示されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261128-clickbait-paradox/",
       "visual": "ai"
     },
     {
@@ -179,26 +199,6 @@
       "title": "サブスクの「お試し→自動更新」は客を逃していた？ 新規購読者数は「お試し→自動解約」比23％減 140万人で実験",
       "description": "米スタンフォード大学や米シカゴ大学などに所属する研究者らが5月に発表した論文「Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment」は、サブスクリプションのお試し契約における「自動更新」と「自動解約」の条件の違いが、消費",
       "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003503/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-27T03:00:00+00:00",
-      "title": "「フィッシング対策訓練」って実効性あるの？ 約1.2万人に模擬メール送り検証、結果は……",
-      "description": "米パデュー大学に所属する研究者らが発表した論文「Anti-Phishing Training (Still) Does Not Work: A Large-Scale Reproduction of Phishing Training Inefficacy Grounded in the NIST Phish Scale」は、フィッシング対策研修に効果がある",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003502/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-27T02:21:41+00:00",
-      "title": "JAXA宇宙飛行士、5年ぶり募集へ 月面探査を担う人材育成",
-      "description": "募集は2021年以来約5年ぶり。将来の月面探査や地球低軌道活動を担う新たな宇宙飛行士候補者を育成する。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003512/",
       "visual": "ai"
     },
     {
