@@ -1,14 +1,184 @@
 {
-  "updatedAt": "2026-11-30T23:33:05.158141+00:00",
+  "updatedAt": "2026-12-01T14:38:15.237892+00:00",
   "articles": [
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-11-30T23:00:00+00:00",
-      "title": "Googleアカウントがバンされた時に取るべき行動をまとめた「bannedfromgoogle」",
-      "description": "Googleアカウントが無効(バン)になった場合、Googleサービスにログインすることも、Googleでログインすることもできなくなります。アカウントを復元するために再審査請求を行うこともできますが、必要な対処をすぐに行いたい、あるいはバンに備えてGoogleサービスから別サービスへの移行を計画しているという時に使えそうなウェブサイトが「bannedfro",
-      "url": "https://gigazine.net/news/20261201-bannedfromgoogle/",
+      "time": "2026-12-01T14:00:00+00:00",
+      "title": "ブラウザ内で3つのLinux VMがWebAssemblyで動いて表示されそれぞれ異なるブラウザFirefox・Chromium・Epiphanyが動作する「Side by Side」",
+      "description": "ウェブサイトの見え方は使用するブラウザの描画エンジンごとに異なるため、開発や検証の現場では複数のブラウザをインストールして切り替える手間がかかります。こうした確認作業を1つのタブで完結させ、WebAssembly上で3つのLinux VMを同時起動しFirefox・Chromium・Epiphanyという本物のブラウザを横並びで操作できる静的ウェブアプリ「S",
+      "url": "https://gigazine.net/news/20261201-side-by-side/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T12:00:00+00:00",
+      "title": "脳にインプラントを埋め込んだハトを「遠隔操作できるカメラ付きドローン」として活用する航空撮影サービスがロシアで始まる",
+      "description": "ロシアの神経技術企業「Neiry」が2026年11月25日、脳にインプラントを埋め込んだハトを遠隔操作して航空撮影を行うサービスのベータ版を開始したと発表しました。生きた鳥の飛行能力を利用した「バイオドローン」は一般的なドローンよりも長時間にわたって飛行できるとのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-brain-implanted-pigeons/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T11:00:00+00:00",
+      "title": "Steamが新作ゲーム＆新規開発者の増加で2027年2月のSteam Nextフェスを中止、AIの普及による影響という指摘も",
+      "description": "ValveのPCゲームプラットフォームであるSteamは、発売前の新作ゲームの無料体験版をまとめて遊べるオンラインイベントとして「Steam Nextフェス」を定期開催しています。しかし、2027年2月に予定されていたSteam Nextフェスが中止となりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T10:15:00+00:00",
+      "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
+      "description": "複数のAIモデルを利用できるプラットフォーム「OpenRouter」の集計で、ユーザーが1日にAIモデルに費やした金額においてGoogleが2026年内で初めてAnthropicを上回ったことが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-01T10:07:15+00:00",
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "description": "米SpaceX傘下のSpaceXSIは、AIコーディングツール「Cursor」と「Grok Build」のブランドをGrok Buildに統一する。名称変更後もCursorの基本機能を維持し、新機能も追加する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T10:00:00+00:00",
+      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+      "description": "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T09:45:00+00:00",
+      "title": "2026年12月1日のヘッドラインニュース",
+      "description": "Osaka Metro、近畿日本鉄道、京王電鉄、NANKAIの鉄道4社が共同で設立した「鉄道eスポーツアライアンス」が、オンライン対戦型麻雀ゲーム「雀魂 -じゃんたま-」を用いたeスポーツ大会「雀魂 鉄道杯」を開催すると発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-headline/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T08:23:00+00:00",
+      "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
+      "description": "フランスに拠点を置くAI開発企業のMistralが埋め込みモデル「Mistral Multimodal Embed(別名：Clipstral)」を2026年11月30日にリリースしました。無償で使えるオープンウェイトモデルとして公開されており、強力な検索システムなどを構築できます。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T08:15:00+00:00",
+      "title": "Googleがアカウント無効化措置の発生を減らすためシステム改善を決定、SMS認証を大幅拡大へ",
+      "description": "GoogleがユーザーのアカウントがBAN(無効化)される問題への対応として、システム全体の見直しと、SMS認証を拡大する方針を明らかにしました。きっかけは「Google Antigravityを使おうとしたらアカウントが凍結された」というユーザーの投稿でした。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-google-account-sms-verification/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T08:00:00+00:00",
+      "title": "酸味のあるいちご味とコク深いバター味をダブルで楽しめる「ダブルのサンダーひとくちサイズ いちご&バター」試食レビュー",
+      "description": "「ブラックサンダー」の有楽製菓から、「ダブルのサンダーひとくちサイズ いちご&バター」が2026年12月1日に新登場しました。「いちご」と「バター」の2種類をひと袋に詰め合わせたブラックサンダーひとくちサイズシリーズ初のアソートタイプになっているとのことなので、編集部に届いた新商品をさっそく食べてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-black-thunder-strawberry-butter/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-01T07:00:00+00:00",
+      "title": "なんと日本は1人当たりのサイバー攻撃被害数がアメリカ以上、2026年だけで漏洩した個人情報は6億件以上",
+      "description": "経済紙のFinancial Timesが日本のサイバー攻撃の事例を取り上げ、「人口当たりでアメリカより被害が大きい」とする専門家の指摘を紹介しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261201-japan-cyber-attack/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-01T02:51:53+00:00",
+      "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+      "description": "リクルートが、生成AIで理想の住まいを約3分で描く無料アプリを提供開始。先行体験では、家づくりに対する夫婦間の温度差が縮まった事例もあった。開発者にサービスの狙いや技術面での工夫を聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-01T02:28:54+00:00",
+      "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
+      "description": "「なぜ平文で保存していたのか」「2026年にあり得ない実装」といった声が出ている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-01T02:15:38+00:00",
+      "title": "日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け",
+      "description": "子供と接する仕事に就く人の性犯罪歴を雇用主側が確認する「日本版DBS」制度のシステムに脆弱（ぜいじゃく）性が見つかった問題で、こども家庭庁は12月1日、新たにシステムを開発し直すと発表した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-01T01:33:34+00:00",
+      "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
+      "description": "同社はITエンジニアを顧客企業に常駐させるSES業者。「ITエンジニアの生涯所得を1億円UPさせる」「エンジニアへの還元率83％」を掲げ、エンジニアへの高還元を売りにしていた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-01T01:00:00+00:00",
+      "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
+      "description": "11月9日、楽天モバイルと米AST SpaceMobileが新会社Rakuten ASTを設立し、総務省が1480億円を補助する衛星ダイレクト通信サービス整備事業「J-LEO」の衛星網構築に向けた活動を開始した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-11-30T23:31:38+00:00",
+      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+      "description": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-11-30T23:06:15+00:00",
+      "title": "IIJ、ISP向けメールシステムに不正アクセス メアドとパスワード最大30万件超漏えいか",
+      "description": "愛媛CATVやコスモスネットワーク（運営：四国中央テレビ）など同サービスを利用する各社が、ユーザー向けにパスワードの変更などを求める通知を出している。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
       "visual": "ai"
     },
     {
@@ -29,176 +199,6 @@
       "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
       "description": "Googleは、不正利用を検知する自動システムの誤作動によるアカウント停止対策を強化すると発表した。AI開発環境「Antigravity」利用時の停止騒動を受けたもので、AI利用とは無関係と説明。30日からSMS認証による復旧対象を大幅に拡大し、ユーザー自身が数秒で復旧できるケースを増やすと告知した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T22:14:20+00:00",
-      "title": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
-      "description": "対象は現会員に加え、会員登録をせずに購入した人、退会した人、届け先の人、生産者、ふるさと納税の利用者も含む。人数は「精査中」で、確定次第公表する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T22:00:00+00:00",
-      "title": "プーチン大統領が「ロシアのAI」について言及、労働力不足と戦争がAI推進の妨げとなっているとの指摘も",
-      "description": "ロシアでAIに関するカンファレンスが行われ、ウラジーミル・プーチン大統領も姿を見せました。大統領は「経済と、人々の生活のあらゆる場面にAIを導入したい」との考えを示しましたが、アメリカメディアはいくつかの課題を指摘しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261201-russia-ai-putin/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T21:45:54+00:00",
-      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
-      "description": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T21:00:00+00:00",
-      "title": "遺伝子改変したアデノウイルスをすい臓がんの腫瘍に直接注射した患者で15カ月間も病状の進行が確認されなかったとの報告",
-      "description": "アメリカ・ミネソタ大学医学部に所属する山本正人教授らが、がん細胞を壊すウイルスの安全性を調べる第1相臨床試験で、最初にウイルスの投与を受けた「すい臓がん」患者3人全員の病状が安定したと報告しました。うち1人ではウイルス投与後にがんの進行が見られない状態が15カ月間続いているとのことです。続きを読む...",
-      "url": "https://gigazine.net/news/20261201-pancreatic-cancer-virus-injection/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T14:00:00+00:00",
-      "title": "無料でデジタル文書の電子署名ができる「DocuSeal」、最大100MBのPDF・DOCX・XLSX・画像形式に対応して署名ワークフローを自動化しセルフホスト可能",
-      "description": "契約書や申込書の電子署名を進める際、PDFやOffice文書・画像など形式の異なるファイルを変換する手間や外部サービスの利用料がかかります。そこでPDF・DOCX・XLSX・画像などのファイルを1件あたり最大100MBまでそのまま読み込み、署名ワークフローを自動化して無料でセルフホストできるオープンソースの電子署名プラットフォームが「DocuSeal」です。",
-      "url": "https://gigazine.net/news/20261130-docuseal/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T13:00:00+00:00",
-      "title": "広告ブロッカー・AdGuardの永久ライセンスを30％オフでお得aにゲットしてGIGAZINEサーバーにも貢献！2026年度10月分のGIGAZINEのアクセス解析結果はこんな感じ",
-      "description": "お知らせその1、読者からのcamp.gigazine.netやタレコミ経由で「GIGAZINE上に表示される詐欺・迷惑広告」報告に基づいて広告を消せば消すほどGIGAZINEのサーバー運営が危機に陥るという歪な構造を打開するため、広告ブロッカーの開発元である「AdGuard」と提携しました。GIGAZINE読者がGIGAZINE上の広告を消すだけで無く、あら",
-      "url": "https://gigazine.net/news/20261130-access/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T12:00:00+00:00",
-      "title": "Claudeを使ってアマチュア天文家が「準惑星候補の天体」を発見",
-      "description": "準惑星とは、太陽をめぐる軌道を周回しておりそれ自身の重力で球形になっているものの、他の天体の軌道を変えるほどの重力はない天体の総称です。Googleマップのデザイナーでありアマチュア天文家のジョシュア・ウォーク氏が、「AIモデルのClaudeを使って準惑星候補の天体を発見した」と報告しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261130-amateur-astronomers-ai-dwarf-planet/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T11:00:00+00:00",
-      "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる",
-      "description": "アメリカは国家安全保障上の懸念から中国への高性能AIチップの輸出を規制していますが、規制対象となっているNVIDIA製GPUが中国に流入し続けています。AI関連メディアのAi Latelyがアメリカ司法省の発表した4件の密輸事件を分析し、各事件の規模や密輸に共通する特徴をまとめています。続きを読む...",
-      "url": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T10:00:00+00:00",
-      "title": "独自のキャラクターや誰かが公開している3Dモデルをデスクトップに召喚できる「VRM Mate」レビュー、「Desktop Mate」と同じようにモーションやアラームもアリ",
-      "description": "デスクトップ上に3Dキャラクターを呼び出して反応を楽しめるアプリ「Desktop Mate」と各種キャラクターのDLCを展開しているインフィニットループが、新たに独自のキャラクターや他の人が共有したキャラクターをデスクトップ上に召喚できる「VRM Mate」のリリースを予定しており、発売に先駆けてベータ版を提供してもらったため、実際に使用してみました。続きを",
-      "url": "https://gigazine.net/news/20261130-vrm-mate/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T09:41:00+00:00",
-      "title": "イラストマンガ創作部の絵チャ講座ワークショップを茨木地区文化祭でやってみたよレポート",
-      "description": "2026年11月8日(日)午前10時から15時まで、第59回茨木地区文化祭にて、普段の放課後子ども教室のイラストマンガ創作部でやっている絵チャ講座の出張お試し版をワークショップとしてやってみたのでアフターレポートです。想像を絶するぐらいの大好評っぷりでかなりオドロキという感じでした。続きを読む...",
-      "url": "https://gigazine.net/news/20261130-illustration-manga-creation-club-workshop/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T06:41:17+00:00",
-      "title": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年の歴史に幕",
-      "description": "システム老朽化のため27年3月29日にサービスを終了する予定だったが、不正アクセスの影響で約5カ月前倒しになった。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T05:45:38+00:00",
-      "title": "米国営業「数千ドル使ってほぼ成果なし」だった製麺会社 突破口はまさかの“全米ラーメン店デジタルマップ”",
-      "description": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。この連載では、こうした企業のIT戦略をインタビューで深掘りする。麺や食材の製造・販売を手掛ける西山製麺（札幌市）を取り上げる。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T05:19:49+00:00",
-      "title": "「RSA暗号がAIに破られた」うわさ拡散 平将明・元デジタル相、政府に「対応の準備を」",
-      "description": "「OpenAIやAnthropicといったAI研究所が、RSA暗号をはじめとした公開鍵暗号を効率的に破ることができるアルゴリズムを発見した」とのうわさをNatureが報道。平氏が引用ポストした。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T03:22:02+00:00",
-      "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など",
-      "description": "開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T03:21:16+00:00",
-      "title": "マイナアプリに脆弱性 不正リンクからフィッシングサイトに誘導される恐れ 最新版に更新を",
-      "description": "ユーザーが不正なリンクをクリックすることで、任意のサイトへアクセスさせられる恐れがある。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-11-30T03:05:41+00:00",
-      "title": "「ダークパターン」年間被害は推計3兆円規模 ネット上の意に反した誘導に気をつけて",
-      "description": "大規模な個人情報漏洩（ろうえい）事案も相次ぐ昨今、ネット上のサービス利用には慎重さが求められる。悪意あるダークパターンの手口と、騙（だま）されない対策を専門家に聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003553/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-11-30T00:00:00+00:00",
-      "title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
-      "description": "お気に入りの写真や絵画を部屋に飾りたいと思っても、写真を印刷したり額縁の中身を入れ替えたりするのは意外と手間がかかるもの。スマートホーム製品を展開するSwitchBotから登場した「SwitchBot AIアートキャンバス2」はフルカラーE-Inkディスプレイを採用した充電式のアートフレームで、世界の名画やスマートフォンで撮影した写真やAIで生成したアートを",
-      "url": "https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/",
       "visual": "ai"
     },
     {
