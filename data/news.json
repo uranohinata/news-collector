@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-05T00:41:13.859142+00:00",
+  "updatedAt": "2026-12-05T08:49:10.407660+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-05T08:00:00+00:00",
+      "title": "ビットコインの価格が4万ドル台まで下落、「恐怖指数」はFTX破綻直後の水準まで上昇",
+      "description": "2025年に最高12万ドル(約1930万円)超にまで達していた仮想通貨・ビットコインの価格が2026年夏から下降局面に入り、2026年12月についに4万ドル(約643万円)台にまで下がりました。今後30日間の価格変動の予測値指標で、投資家の不安感が数値になった「恐怖指数」に相当するVolmex Implied Volatility Indexは大手取引所・F",
+      "url": "https://gigazine.net/news/20261205-bitcoin-drops-on-security-concerns/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-05T07:00:00+00:00",
+      "title": "無料でFinderのサイドバーに実行中のiOSシミュレーターを表示しファイルをドラッグ＆ドロップで出し入れできる「SimDrop」",
+      "description": "XcodeのiOSシミュレーターとMacの間でテスト用の画像や設定ファイルをやり取りする際、毎回コマンドラインツールを実行したり深い階層のUUIDフォルダーを探したりするのは手間がかかります。こうした作業を簡略化し、起動中のiOSシミュレーターだけをmacOSのFinderサイドバーへ自動表示して、写真ライブラリやダウンロードフォルダーへドラッグ＆ドロップで",
+      "url": "https://gigazine.net/news/20261205-simdrop/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-05T06:00:00+00:00",
+      "title": "RGBで表現できる全1677万7216色を1つの立方体に詰め込んで自由に探索できる「RGB Cube」",
+      "description": "赤・緑・青の3色の組み合わせで色を表現するRGBでは、各色成分を8bitで表現する場合、1677万7216色を扱うことができます。この1677万7216色を1つの立方体として可視化し、ブラウザ上で立体的に色空間を探索できるウェブアプリが「RGB Cube」です。続きを読む...",
+      "url": "https://gigazine.net/news/20261205-rgb-cube/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-05T03:00:00+00:00",
+      "title": "「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた",
+      "description": "キャラクターの3DモデルをPCの画面上に表示できる「Desktop Mate」から、1st PLACEのバーチャルアーティスト「OИE(オネ)」のDLCが2026年11月26日に登場しました。10月にDesktop Mateで登場した「IA(イア)」の妹分であり、両方持っているとマルチキャラクター機能により並べて表示する事もできます。続きを読む...",
+      "url": "https://gigazine.net/news/20261205-desktop-mate-one/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-05T00:29:59+00:00",
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "description": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -74,41 +124,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-04T10:30:00+00:00",
-      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-      "description": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking",
-      "url": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-04T10:00:00+00:00",
-      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
-      "description": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しま",
-      "url": "https://gigazine.net/news/20261204-open-weight-model-score/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-04T09:48:16+00:00",
       "title": "楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定",
       "description": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-04T09:47:00+00:00",
-      "title": "2026年12月4日のヘッドラインニュース",
-      "description": "アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』と有馬記念がコラボした「JOJO ARIMA」の開催が決定しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261204-headline/",
       "visual": "ai"
     },
     {
@@ -129,16 +149,6 @@
       "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず",
       "description": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-04T08:30:00+00:00",
-      "title": "『VIVANT』とコラボしたCoCo壱番屋の「トムヤムクンスープカレー」レトルト版はタイ料理らしさ満点で癖になる味わい",
-      "description": "カレーハウスCoCo壱番屋が映画『VIVANT』の公開にあわせ、レトルトの「トムヤムクンスープカレー」の販売を2026年12月4日(金)に開始しました。VIVANTコラボのレトルトスープカレーがどんな味になっているのか気になったので購入し、購入特典の限定オリジナルカードもゲットしました。続きを読む...",
-      "url": "https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung/",
       "visual": "ai"
     },
     {
@@ -189,16 +199,6 @@
       "title": "ITシステムの「暗号破り」、AIで早まる恐れ 米政府とIT大手が勧告 仮想通貨は暴落",
       "description": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-04T02:59:47+00:00",
-      "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
-      "description": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
       "visual": "ai"
     },
     {
