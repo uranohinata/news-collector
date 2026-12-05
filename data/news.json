@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-04T17:44:53.552568+00:00",
+  "updatedAt": "2026-12-05T00:41:13.859142+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-05T00:00:00+00:00",
+      "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+      "description": "Amazonが、傘下の読書記録・書評コミュニティサイト「Goodreads」を含む複数部門で人員削減を実施しました。AmazonはGoodreadsのエンジニア全員を解雇したとのウワサも流れていましたが、Amazonはこれを正式に否定しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-04T23:00:00+00:00",
+      "title": "「幽霊学生」を入学させて奨学金を受け取る詐欺が発生",
+      "description": "盗んだ個人情報を使って大学に偽の学生を入学させ、奨学金を不正に受け取るという詐欺事件がアメリカで発生したことが分かりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261205-ghost-student-scheme/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -134,16 +154,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-04T06:55:00+00:00",
-      "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める",
-      "description": "テキサス州の保護者グループが、Googleが有害なAIを生徒に強制的に使わせていると主張して、Googleに対し集団訴訟を起こしました。続きを読む...",
-      "url": "https://gigazine.net/news/20261204-google-parents-lawsuit/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-04T05:51:49+00:00",
       "title": "暗号資産大手Coinbaseが「コードレッド」 耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
@@ -189,16 +199,6 @@
       "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止 「VIVANT」公開の週末に",
       "description": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-04T00:00:00+00:00",
-      "title": "自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK",
-      "description": "通常の吸引掃除だけでなく専用ローラーモップによる水拭きも可能で、付属の全自動ステーションでゴミ収集やモップへの給排水、モップの乾燥まで自動で行ってくれる便利なロボット掃除機「SwitchBot お掃除ロボットS30」が登場しました。ゴミ掃除から水拭きまで一手に担ってくれる上にメンテナンスの手間も最小限で済み、アプリで清掃予約をしておけば自分が家を空けている時",
-      "url": "https://gigazine.net/news/20261204-switchbot-s30/",
       "visual": "ai"
     },
     {
