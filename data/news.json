@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-06T06:05:36.657598+00:00",
+  "updatedAt": "2026-12-06T15:52:53.210826+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-06T09:58:00+00:00",
+      "title": "WebP画像は黒塗りで隠した文字の情報が画像全体に残ってしまう可能性がある",
+      "description": "写真やスクリーンショットなどの画像に含まれた個人情報や機密情報を隠すため、文字の部分を黒く塗りつぶす「墨消し」をすることがしばしばあります。しかし、元の画像がJPEG形式などの非可逆圧縮形式で保存されている場合は墨消しした情報が画像のほかの場所に残ってしまう可能性があり、WebP形式では特に注意が必要であるとプログラマーのトーマス・カルピニエツ氏が警告してい",
+      "url": "https://gigazine.net/news/20261206-webp-redact/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-06T09:56:00+00:00",
+      "title": "1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳",
+      "description": "NVIDIAのGeForce RTX 3060Tiを1個だけ使って学習した言語モデル「Lyra-326M」が公開されました。開発者のLuka氏はセルビア在住の14歳とのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261206-lyra-326m/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-06T09:00:00+00:00",
+      "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
+      "description": "AIコーディングエージェントにウェブページの制作を任せると、配置は整っていても配色・書体・枠線が毎回似たような仕上がりになりがちです。そこで247作品の調査データと単体HTMLの映画祭作例を収録し、題材の主役や利用目的から配色・書体・余白・構図を決められる無料の日本語フロントエンドデザインスキル「Anything Frontend Art Direction",
+      "url": "https://gigazine.net/news/20261206-anything-frontend-art-direction/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-06T06:38:32+00:00",
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+      "description": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -84,36 +124,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-05T09:33:00+00:00",
-      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
-      "description": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-05T09:00:00+00:00",
-      "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
-      "description": "ハードウェアレビュー系ニュースサイトのPhoronixにより2026年11月4日、SynapticsがオープンソースのDisplayLinkドライバー「Vino」の開発を法的に阻止した可能性が高いと報じられました。続きを読む...",
-      "url": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-05T08:00:00+00:00",
-      "title": "ビットコインの価格が4万ドル台まで下落、「恐怖指数」はFTX破綻直後の水準まで上昇",
-      "description": "2025年に最高12万ドル(約1930万円)超にまで達していた仮想通貨・ビットコインの価格が2026年夏から下降局面に入り、2026年12月についに4万ドル(約643万円)台にまで下がりました。今後30日間の価格変動の予測値指標で、投資家の不安感が数値になった「恐怖指数」に相当するVolmex Implied Volatility Indexは大手取引所・F",
-      "url": "https://gigazine.net/news/20261205-bitcoin-drops-on-security-concerns/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-05T00:29:59+00:00",
       "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
@@ -189,16 +199,6 @@
       "title": "AWSとOpenAIが協力してFDEを展開へ",
       "description": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-04T05:03:01+00:00",
-      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に",
-      "description": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
       "visual": "ai"
     },
     {
