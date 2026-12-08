@@ -1,6 +1,156 @@
 {
-  "updatedAt": "2026-12-08T04:55:25.309540+00:00",
+  "updatedAt": "2026-12-08T16:17:49.992209+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T15:00:00+00:00",
+      "title": "Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ",
+      "description": "Android 18のベータ版が2026年12月3日にリリースされました。記事作成時点では目立った新機能は搭載されていないものの、今後のテストに役立つようにPixelにインストールする手順をまとめてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261209-android-18-beta-pixel/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-08T13:34:50+00:00",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+      "description": "The New York Timesは、SpaceXのAI部門SpaceX Super Intelligenceを著作権侵害で連邦地裁に提訴した。AIアシスタント「Grok」の学習に数百万件の記事が無断利用され、有料記事のペイウォールを回避して全文出力する事例もあったと主張。損害賠償やモデルの破棄を求めている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-08T13:01:08+00:00",
+      "title": "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
+      "description": "Amazonは、配達員を支援する配達ロボットの小規模な実証実験を実施していると発表した。3月に買収したスイスのフィジカルAI企業RIVRの技術を活用し、4本脚の先に車輪を備えたロボットが階段や縁石を越えて配送車から玄関先まで荷物を運ぶ。安全確保のため1台ごとに専任スタッフが同行する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-08T12:30:06+00:00",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+      "description": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T12:00:00+00:00",
+      "title": "Google Pixel 8aにプライバシー重視OSのGrapheneOSとCalyxOSを入れると性能は変化するのか？",
+      "description": "「新しいAndroidスマホを買おうとしたが、データを収集したりAIアシスタントを押し付けたりしてくるGoogleの姿勢には疑問があるので最新のPixelにはしたくなかった」というUtkarsh J.氏が、Androidに比べてプライバシーに重点を置いているカスタムOSのGrapheneOSとCalyxOSをPixel 8aにインストールしてベンチマーク結果",
+      "url": "https://gigazine.net/news/20261208-android-grapheneos-calyxos-benchmark-comparison/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T11:25:00+00:00",
+      "title": "海賊版は映画公開初週の興行収入増加につながるがその後は興行収入を減少させるという研究結果",
+      "description": "オンライン海賊版が正規のコンテンツの売り上げに与える影響については、「ネガティブな影響を与えない」という報告書や、海賊版サイトをブロックしたら正規コンテンツの消費量が上がったという研究結果、海賊版によって映画が受けるダメージはジャンルによって変わるという研究結果など、見解が分かれています。アメリカとカナダの研究者が2026年11月に公開した論文では、海賊版の",
+      "url": "https://gigazine.net/news/20261208-piracy-movies-launch/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T11:00:00+00:00",
+      "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
+      "description": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、動画生成AIモデル28種類のAPI利用料金を比較した結果を公開しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T10:00:00+00:00",
+      "title": "インターネットが通じない山小屋から約3km離れた実家にデータを送信するためにエンジニアが採用した方法とは？",
+      "description": "インターネットが通じない山小屋の気温や太陽光発電の状況を遠隔地から確認できるようにするため、エンジニアのヤコブ・マイヤー氏が長距離無線通信技術「LoRa」を用いた通信装置を製作し、実際に通信できるかどうかを検証しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261208-off-grid-lora-in-the-alps/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-08T09:07:26+00:00",
+      "title": "国内で漏えいした情報の件数、1年で13倍超に 約6.7億件、約96％が下半期に集中",
+      "description": "調査会社のＭＭ総研が12月8日、2026年に国内の組織から漏えいした。もしくはその可能性がある情報の数が、25年比で13.4倍近くに増えているとのリサーチ結果を発表した。22年は890万件、23年は1588万件、24年は2358万件、25年は4953万件だったところ、26年は11月末時点で6億6596万件に上った。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T09:00:00+00:00",
+      "title": "2026年12月8日のヘッドラインニュース",
+      "description": "ファーストキッチンで2026年12月10日(木)から、3種類のチーズを使用した濃厚な「プレミアムチーズバーガー」「プレミアムチーズバーガーダブル」「プレミアムチーズチキン竜田バーガー」が登場します。創業当時から愛されている「ベーコンエッグバーガー」をベースに、ほんのりとした酸味とミルクの風味が楽しめるマリボー、雪に見立てた薄切りパルメザン、そしてコクのあるチ",
+      "url": "https://gigazine.net/news/20261208-headline/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T08:55:00+00:00",
+      "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
+      "description": "AnthropicのAIコーディングツール「Claude Code」が、ユーザーから指示されていないにもかかわらずユーザー自身のトークンを消費してAnthropicに提出するバグ報告の下書きを作成しているとの指摘が上がっています。バグ報告の下書きを自動で作成する機能はデフォルトで有効になっており、ユーザーの間で物議を醸しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T08:10:00+00:00",
+      "title": "濃厚なチョコ感が味わえる「至福のブラックサンダー 三ツ星ショコラ」を食べてみた、エクアドル産厳選カカオ使用で華やかな味",
+      "description": "人気チョコレート菓子のブラックサンダーでおなじみの有楽製菓から、2026年12月8日(火)に「至福のブラックサンダー 三ツ星ショコラ」が登場しました。コーティングチョコレートにカカオ豆の原生種に近いエクアドル産のアリバ種のみを使用し、圧倒的なチョコ感とごほうび感が楽しめるというチョコがどんな味になっているか気になったので、実際に食べてみました。続きを読む..",
+      "url": "https://gigazine.net/news/20261208-black-thunder-mitsuboshi-chocolat/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-08T07:54:00+00:00",
+      "title": "GTA6の影響でPS5とXBOXが品薄に、PS5 Proは中古市場で定価の約1.8倍にまで高騰",
+      "description": "2026年11月19日に発売された人気ゲーム「グランド・セフト・オートVI(GTA6)」の影響でPlayStation 5やXBOX Series Xなどのゲーム機が品薄となっています。アメリカやカナダでは店頭からPS5の在庫が消え、上位モデルのPlayStation 5 Proも中古市場で定価の約1.8倍にまで高騰しているとThe New York Tim",
+      "url": "https://gigazine.net/news/20261208-ps5-gta-6-sony-buyers/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-08T07:40:08+00:00",
+      "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+      "description": "スマートバンクは12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。開発のきっかけや、AIによる意図しない購入への備えを同社に聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-08T07:35:05+00:00",
+      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
+      "description": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -9,36 +159,6 @@
       "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
       "description": "スリコやチャオパニックなど多数のブランドを展開するパル社の通販サイト「PAL CLOSET」に不正アクセス。退会者を含む会員情報約960万件（うち約408万件は注文情報）が外部へ流出した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T03:58:00+00:00",
-      "title": "NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言",
-      "description": "アメリカ国家安全保障局(NSA)は2026年12月2日に、国家安全保障に関わる機関に対して、暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。勧告の内容やOpenAI・Anthropicの「既存の暗号技術の弱点を発見した」という発表から、暗号技術を取り巻く状況が推測されていましたが、新たに関係者の証言からその詳細が明らかになっ",
-      "url": "https://gigazine.net/news/20261208-elliptic-curve-cryptography/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T03:44:00+00:00",
-      "title": "AMDがAIロボットの開発を促進するべくシミュレーション技術開発企業「Robotec.ai」を買収",
-      "description": "AMDがロボットシミュレーション技術を開発する企業「Robotec.ai」を買収したことを発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-amd-acquires-robotec-ai/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T03:30:00+00:00",
-      "title": "「月の引力」が人々の睡眠パターンに影響を与えているとの研究結果",
-      "description": "人間の体には24時間周期の概日リズム(体内時計)が存在しており、睡眠パターンもこの概日リズムに従っています。ところが新たな研究では、潮の満ち引きにも関連している「月の引力(潮汐力)」が人間の睡眠パターンに影響している可能性があると示されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-moon-gravity-affect-your-sleep/",
       "visual": "ai"
     },
     {
@@ -64,131 +184,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T03:15:00+00:00",
-      "title": "AIモデル「MiniMax M4」の一般向けモデルは暗号解読機能に制限あり",
-      "description": "2026年12月に発表されたAIモデル「MiniMax M4」は能力の悪用を懸念して、オープンウェイトモデル版では特定の高度な暗号解読機能が制限されることが明らかになりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-minimax-m4-restricted-advanced-encryption-systems/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-08T03:00:00+00:00",
       "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
       "description": "米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor Demand」は、AIコーディング支援ツールの企業導入が、技術職の採用や雇用構造に与える因果効果を分析した研究報告だ。",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T03:00:00+00:00",
-      "title": "デスクトップにニコニコ動画のマスコットを召喚できる「Desktop Mate」のDLC「ニコニコテレビちゃん」レビュー、ニコニコおなじみの弾幕や時報が楽しめる",
-      "description": "PCのデスクトップ上に3Dキャラクターを表示して楽しめる基本プレイ無料のアプリ「Desktop Mate」に、動画コミュニティサービス「ニコニコ」の公式マスコットキャラクター「ニコニコテレビちゃん」が追加コンテンツ(DLC)として2026年12月8日(火)に登場しました。さまざまな仕草に加え、ニコニコ動画やニコニコ生放送でおなじみの弾幕や時報を再現した演出も",
-      "url": "https://gigazine.net/news/20261208-desktop-mate-niconico-tv-chan/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T02:58:00+00:00",
-      "title": "「人間のAIへの愛着度」や「AIが人間の秘密を知る精度」などの調査結果をイギリスの政府機関が公開",
-      "description": "イギリスのAIセキュリティ研究所(AISI)が、AIが人間に与える影響力を調査した結果を報告しました。「AIは人々の愛着形成を促すことができるか？」「AIは会話から個人情報を推測できるのか？」といった分野が調査されています。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-ai-system-influence-people/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T02:55:00+00:00",
-      "title": "製薬大手イーライリリーの新肥満治療薬レタトルチドが直接比較試験で最も強力な減量効果を持つ肥満治療薬であることを証明",
-      "description": "製薬大手のイーライリリーが開発中の肥満治療薬である「Retatrutide(レタトルチド)」が、既存の肥満治療薬との直接比較試験で、最も強力な減量効果を発揮したことが報告されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-new-obesity-drug-retatrutide-most-powerful/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T02:51:00+00:00",
-      "title": "Apple Watchの常時音声認識AI機能についてニューハンプシャー州司法省のデータプライバシー部門が録音同意要件に違反していないか調査を開始",
-      "description": "Apple Watchには、会話内容の要約を生成できる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」というAI機能が新しく追加されました。これらの機能について、ニューハンプシャー州司法省のデータプライバシー部門が調査を開始していることが報道により明らかになっています。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-new-hampshire-reviews-apple-watch-ai-features-privacy-concerns/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-08T02:48:23+00:00",
-      "title": "カゴヤの電源障害、原因は安全装置の設定不備 落雷がきっかけ",
-      "description": "ブレーカーの役割を担う安全装置の設定が適切に変更されていなかったことが原因。設備自体の不具合や、設備への不正アクセスが原因ではないという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003815/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-08T02:46:00+00:00",
-      "title": "Alibabaが動画生成AI「HappyWan」をリリース、最長45秒の動画を作成可能で参照コンテンツは最大70個入力可能",
-      "description": "中国の大手テクノロジー企業であるAlibabaが動画生成AI「HappyWan」をリリースしました。続きを読む...",
-      "url": "https://gigazine.net/news/20261208-alibaba-happywan-video-generation-ai/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-08T02:19:42+00:00",
-      "title": "神戸市で「書かない窓口」今月から順次区役所で導入 待ち時間短縮に期待",
-      "description": "神戸市が区役所の転出入手続きで導入を始めた「書かない窓口」で、市の検証では5人家族の住民票の異動などにかかる滞在時間が約36分から約16分に削減できた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003812/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-08T02:00:00+00:00",
-      "title": "AIに「使われた分だけ払う」はなぜ難しい？ 「許諾済み漫画データセット」は権利者還元の答えになるか",
-      "description": "日本の本が、AIの学習データとして海を渡っている。古書店への大量注文、取次を通じた米Anthropicへの販売。では、AIに使われた本の書き手に対価は届くのか。筆者自身が結んだRAG契約で見えた配分の仕組みと、漫画家や出版社から許諾を得て100万ページの漫画データセットを整えたVisual Bankの試みから、AIと権利をつなぐ現実的な道を探る。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-08T01:42:11+00:00",
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-      "description": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-08T01:39:40+00:00",
-      "title": "AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か Have I Been Pwnedが報告",
-      "description": "情報漏えい確認サービス「Have I Been Pwned」は、DoorDashが公表したAI悪用のサイバー攻撃で流出したとされる約2億7390万件のメールアドレスをデータベースに追加したと発表した。流出情報の大半は氏名や連絡先などで、パスワードや決済カード情報は含まれないという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-08T00:30:40+00:00",
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "description": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
       "visual": "ai"
     },
     {
