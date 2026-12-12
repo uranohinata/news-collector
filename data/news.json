@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-12T05:15:29.626764+00:00",
+  "updatedAt": "2026-12-12T20:57:37.164948+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-12T14:58:14+00:00",
+      "title": "Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは",
+      "description": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T14:50:00+00:00",
+      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+      "description": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T11:30:00+00:00",
+      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+      "description": "Ankerは3種類の主要プラグを搭載して世界各国のプラグ形状に変換が可能なユニバーサルチャージャー「Anker Nano Universal Charger(4-in-1, 100W, Display)」を2026年11月24日に発売しました。コンパクトに持ち運び可能＆ディスプレイ付きでリアルタイムの情報を確認可能な海外旅行や出張に最適なアイテムになっている",
+      "url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T09:00:00+00:00",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "description": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコー",
+      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T08:00:00+00:00",
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+      "description": "Apple初の折りたたみ式スマートフォン「iPhone Duo」は、端末の向きや折り曲げる角度に応じてアプリのレイアウトが変化する仕組みを備えています。また、内側の大画面ディスプレイでは2つのアプリを左右に並べて操作することも可能です。Appleが開発者向けの講演で紹介したiPhone Duo独自のUI設計を参考に、実際にアプリがどのように動作するのかを動画",
+      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T07:15:00+00:00",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "description": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む...",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T06:00:00+00:00",
+      "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+      "description": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自の",
+      "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -54,41 +124,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T14:00:00+00:00",
-      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
-      "description": "音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に対応した会議の文字起こしや音声・動画ファイルの書き起こしまで行えるオープンソースアプリ「OpenWhispr」を使ってみ",
-      "url": "https://gigazine.net/news/20261211-openwhispr/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-11T12:33:24+00:00",
       "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
       "description": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和氏（経営企画本部管掌）が登壇した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T12:00:00+00:00",
-      "title": "Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発",
-      "description": "単一の民間企業ではなく、複数の組織が所有することでプラットフォームの持続可能性を高めることを目標に設計されたデンマークのSNS「Theta」が、サービス開始から2日で8万6000人のユーザーを集めたことが分かりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261211-danish-sns-theta/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T11:00:00+00:00",
-      "title": "「史上最悪のレンタカー体験」をブロガーが告白",
-      "description": "「史上最悪のレンタカーを借りることになった」とブロガーのロンさんが報告しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
       "visual": "ai"
     },
     {
@@ -104,26 +144,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T09:38:00+00:00",
-      "title": "2026年12月11日のヘッドラインニュース",
-      "description": "2005年にPlayStation 2向けに発売されたRPG「テイルズ オブ ジ アビス」が、20年以上の時を経てフルリメイクされることが発表されました。オリジナル版は「テイルズ オブ」シリーズの10周年記念作品で、フルリメイク版はシリーズ30周年を記念した作品となっています。タイトルは「テイルズ オブ ジ アビス リプライズ」で、2027年にPlaySta",
-      "url": "https://gigazine.net/news/20261211-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T09:37:00+00:00",
-      "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
-      "description": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-11T09:09:27+00:00",
       "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた",
@@ -134,31 +154,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T08:40:00+00:00",
-      "title": "50万年前の人類も思い出の品として「お土産」を集めていた可能性",
-      "description": "旅行先で購入したお土産や旅先で拾った貝殻など、思い出の詰まった品を手元に残している人は多いはず。イスラエルのテルアビブ大学やイギリスのオックスフォード大学の研究チームは、約50万年前の人類も思い出を残すために物を収集・保管していた可能性があり、こうした習慣が人間の記憶能力の進化にも影響を与えた可能性があるとする論文を発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261211-early-humans-collect-keepsakes/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-11T08:28:12+00:00",
       "title": "JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯",
       "description": "日本航空（JAL）は12月9日、機内に持ち込めるモバイルバッテリーの容量上限を、2027年1月1日搭乗分から100Wh以下に引き下げると発表した。年をまたいで旅行する場合、往路と復路で上限が変わる。",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-11T06:29:01+00:00",
-      "title": "プロの色調整を“マウス向け”に作り直す 一見「スカスカ」なPremiereカラーモードの狙い キーパーソンに聞く",
-      "description": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
       "visual": "ai"
     },
     {
