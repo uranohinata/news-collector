@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-12T20:57:37.164948+00:00",
+  "updatedAt": "2026-12-13T09:02:09.061298+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-13T09:00:00+00:00",
+      "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
+      "description": "チタンおよびその合金は軽量かつ丈夫であるため様々な分野で広く利用されている大変有用な金属ですが、加工が難しいという欠点がありました。香港科学技術大学(HKUST)の研究者たちにより開発された「変形するにつれて硬化し続けるチタン合金の3Dプリント技術」が、チタン合金の欠点を克服する可能性があります。続きを読む...",
+      "url": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-13T08:24:00+00:00",
+      "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
+      "description": "2026年12月13日(日)に阪神競馬場で開催されたGⅠ・第78回阪神ジュベナイルフィリーズ(JF)を1枠1番・ジーティーマイカが制しました。調教師の前川恭子師はJRA初の女性調教師であり、「JRAの女性調教師として初のGⅠの制覇」の達成となりました。また、鞍上の松山弘平騎手にとってはJRA通算1500勝の区切りにもなりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-13T06:00:00+00:00",
+      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+      "description": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。続きを読む...",
+      "url": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-13T03:00:00+00:00",
+      "title": "無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能",
+      "description": "オンプレミス版Microsoft Exchangeのサポート状況やクラウド移行への懸念から代替サーバーを探す際、既存のOutlookや共有予定表などの業務環境の維持が壁になります。そこでメール・予定・連絡先・ファイル共有を統合し、無料でExchangeの代替として使え、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVにも対応してセルフ",
+      "url": "https://gigazine.net/news/20261213-stalwart/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-13T01:00:00+00:00",
+      "title": "「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果",
+      "description": "自転車移動は日常的に無理なく行える運動のひとつであり、「健康のためにバスや電車ではなく自転車で通勤・通学している」という人もいるはず。約48万人の被験者を13年間追跡した研究では、「自転車に乗って移動する人は認知症になる可能性が低い」という結果が示されています。続きを読む...",
+      "url": "https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-12T23:00:00+00:00",
+      "title": "パートナーの体臭を好む人は性的な満足度も高い",
+      "description": "恋愛関係にあるパートナーのうち相手の体臭を好む人は、匂いで性的興奮を覚えて性的な満足度も高くなる傾向にあることが分かりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261213-body-odor-sexual-intimacy/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-12T22:57:07+00:00",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "description": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -54,71 +124,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-12T07:15:00+00:00",
-      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-      "description": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む...",
-      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-12T06:00:00+00:00",
-      "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
-      "description": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自の",
-      "url": "https://gigazine.net/news/20261212firefox-on-ios/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-12T03:00:00+00:00",
-      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
-      "description": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディングエージェントに執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせ、閲覧アプリでのコメント修正・差分確認・既存",
-      "url": "https://gigazine.net/news/20261212-tsuzuri/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-12T00:26:31+00:00",
       "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
       "description": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
       "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-12T00:00:00+00:00",
-      "title": "楽器の演奏をしている子どもは認知能力や学業成績が優れている可能性",
-      "description": "幼少期は脳の発達にとって重要な時期であり、この時期にさまざまな経験をすることが脳の構造や機能に影響を与える可能性があります。新たな研究では、楽器の演奏をしている子どもは認知能力が高く、学業テストで良い成績を取る傾向があると判明しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261212-musically-trained-children-higher-intelligence/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T23:00:00+00:00",
-      "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展",
-      "description": "モーションキャプチャ俳優のガイ・フォート氏が、「グランド・セフト・オートVI(GTA6)」でキャラクターを演じたはずだがどのキャラクターなのか分からない、という悩みを共有しました。この報告を受けてGAT6のファンがキャラクターを探し始めています。続きを読む...",
-      "url": "https://gigazine.net/news/20261212-gta6-actor-find-own-character/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-11T15:00:00+00:00",
-      "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
-      "description": "世界最大級のゲーム表彰イベント・The Game Awardsが開催され、協力型マルチプレイヤーアドベンチャーゲームの「Big Walk」が、社会的な意義や深いメッセージ性を持つ作品に贈られるGames for Impact賞を受賞しました。Big Walkの開発元であるオーストラリアのインディーゲームスタジオHouse Houseの共同創設者であるジェイク",
-      "url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
       "visual": "ai"
     },
     {
@@ -189,16 +199,6 @@
       "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
       "description": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-11T02:20:24+00:00",
-      "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
-      "description": "Luupが「私は飲酒運転してません」という文言をラッピングした電動キックボードの展開を発表した。安全啓発運動の一環として、同日から年末にかけて渋谷で30台以上を展開。飲酒運転の防止につなげるという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
       "visual": "ai"
     },
     {
