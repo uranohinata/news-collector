@@ -1,54 +1,104 @@
 {
-  "updatedAt": "2026-12-16T06:23:04.654553+00:00",
+  "updatedAt": "2026-12-16T17:28:40.388018+00:00",
   "articles": [
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-16T05:37:00+00:00",
-      "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-      "description": "OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給2500～3000ドル(約40万～49万円)」「航空券やビザ取得費用を全額負担」「ロシア国籍を取得できる」といった待遇が",
-      "url": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
+      "time": "2026-12-16T14:00:00+00:00",
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+      "description": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で",
+      "url": "https://gigazine.net/news/20261216-open-artifacts/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-16T05:10:00+00:00",
-      "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
-      "description": "AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
+      "time": "2026-12-16T13:00:00+00:00",
+      "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+      "description": "近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。経済紙のBloombergが、国際的な犯罪組織がAIや仮想通貨マイニングに使われるハードウェアを盗もうとする動きが活発化していると報じました。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-16T04:46:00+00:00",
-      "title": "Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上",
-      "description": "AIの「Claude」を開発するAnthropicでは、Claudeが多くの業務を担うようになっているとのこと。2026年、社内で一体どれほどAIが使われたのかについてAnthropicが共有しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-anthropic-ai-work/",
+      "time": "2026-12-16T12:00:00+00:00",
+      "title": "メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し",
+      "description": "メモリ価格の高騰と供給不足により、一度流通・使用されたメモリを回収し、メーカーや販売店独自の基準で検査・選別して正常動作を確認したうえで再利用する「再生メモリ」を搭載したスマートフォンの出荷が増えています。市場調査会社のCounterpoint Researchが2026年12月14日に公開したレポートでは、再生メモリを搭載したスマートフォンの出荷台数は20",
+      "url": "https://gigazine.net/news/20261216-refurbished-memory-2027/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-16T04:14:00+00:00",
-      "title": "NVIDIAのジェンスン・フアンCEOがさらに2人の女性と性交渉を持ったと証言したとの報道",
-      "description": "NVIDIAのジェンスン・フアンCEOは密輸疑惑の渦中にあるアリス・フアンという人物と不倫をしたことで、アメリカの議会から厳しい追及を受けています。新たにフアンCEOが以前話していたよりも多くの女性と性的関係を持っていたことを認めたと、ニューヨーク・タイムズが報じました。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
+      "time": "2026-12-16T11:00:00+00:00",
+      "title": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
+      "description": "OpenAIで働くソフトウェアエンジニアのライリー・ウォルツ氏が、「AIエージェントを使ってオンライン大学で準学士号を取得した」と報告しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-16T03:50:00+00:00",
-      "title": "トランプ大統領が「AIの制限や過度な規制を行う体制構築の拒否」を表明",
-      "description": "アメリカ・フロリダ州で開幕したG20首脳会談で、中国やヨーロッパがAIの急速な進歩に対する国際的な安全対策の必要性を訴えたのに対し、アメリカのドナルド・トランプ大統領が「SI(超知能＝AIのこと)を制限したり、過度な規制をしたりする国際主義的体制の構築を拒否する」と主張しました。ただし、中国・習近平国家主席とはAI開発に関する「ガードレール」の必要性について",
-      "url": "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/",
+      "time": "2026-12-16T10:55:00+00:00",
+      "title": "「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言",
+      "description": "AI企業・Anthropicは最も強力なAIモデルによる壊滅的なリスクに政府がどのように対処すべきかについて、2026年6月に最先端モデルの独立評価を義務付けることを提唱し、2026年9月にはダリオ・アモデイCEOが開発者に対し「社内の安全担当者と同等のアクセス権限を持つ評価担当者を社内に配置するべき」など主張しました。12月15日には新たに、業界全体で外部",
+      "url": "https://gigazine.net/news/20261216-anthropic-policy-principles/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-16T10:46:00+00:00",
+      "title": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
+      "description": "日本コンテンツの海外展開の促進と海賊版対策を目的に設立された団体「一般社団法人コンテンツ海外流通促進機構(CODA)」は、刑事摘発されて閉鎖された海賊版サイトのURLを取得し、公式のコンテンツに誘導するページとして利用し始めたことを発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-coda-pirates-domains/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-16T10:00:00+00:00",
+      "title": "自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習",
+      "description": "comma.aiが提供するオープンソースの自動運転システム「openpilot」は、「openpilot 0.1 alpha」が初めてリリースされてから10年を経て、ついに「openpilot 1.0」が公開されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-openpilot-1-0/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-16T09:48:00+00:00",
+      "title": "2026年12月16日のヘッドラインニュース",
+      "description": "2026年12月16日から松のやで「有頭大海老フライ」が食べられるようになりました。通常の海老フライより大きな尾頭付きの海老を豪快に揚げた一品で、頭から尻尾まで丸ごと楽しめます。定食の価格は税込1390円です。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-headline/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-16T09:45:00+00:00",
+      "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
+      "description": "OpenAIのサム・アルトマンCEOによる「人類は高性能AIがどれだけ賢くなれるか決める必要がある」という発表に続いて、アライメント担当責任者のカイ・チェン氏が「超知能の時代における人間の理解の維持」という記事を発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-16T09:30:00+00:00",
+      "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
+      "description": "OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
       "visual": "ai"
     },
     {
@@ -74,16 +124,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T03:05:00+00:00",
-      "title": "「男性の汗」に含まれるフェロモン候補の化学物質が「女性の噂話」に影響を与える可能性",
-      "description": "人間は自分自身の体臭にはなかなか気付けないものですが、無意識のうちに相手の体臭からさまざまな情報を受け取っています。実際、「女性はパートナーがいる男性といない男性の匂いを嗅ぎ分けられる」という研究結果や、「女性の体臭成分には男性にポジティブな生理・心理効果を与えるものがある」との研究結果が報告されています。新たな研究では、「男性の汗」に含まれている化学物質が",
-      "url": "https://gigazine.net/news/20261216-mens-sweat-chemical-womans-gossip/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-16T03:01:15+00:00",
       "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
@@ -104,51 +144,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T03:00:00+00:00",
-      "title": "NVIDIAが意思決定モデル「Nemotron 3.5 Decision」をオープンウェイトモデルとして公開",
-      "description": "NVIDIAが意思決定モデル「Nemotron 3.5 Decision」を現地時間の2026年12月15日に公開しました。オープンウェイトモデルとして公開されており、事後学習による性能強化も可能です。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-nvidia-nemotron-decision/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T02:56:00+00:00",
-      "title": "プロテニス選手テイラー・フリッツがストックホルム・オープンで優勝した時に毎日「World of Warcraft: Forever」をプレイしていたことを明かす",
-      "description": "2026年11月にスウェーデンのストックホルムで開催されたATPツアー250のテニストーナメントであるストックホルム・オープンで優勝したテイラー・フリッツ選手が、同大会で優勝した際、毎日「World of Warcraft: Forever」をプレイしていたことを明かしています。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-tennis-star-taylor-fritz-world-of-warcraft-forever/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T02:55:00+00:00",
-      "title": "MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能",
-      "description": "MetaがパーソナルAIエージェント「Muse」のWindows向けネイティブアプリの提供を開始しました。Microsoft Storeから無料でダウンロード可能で、ユーザーの許可を得た上でPC内のファイルを読み取ったり編集したりできるほか、PC上のアプリを直接操作することも可能です。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-meta-muse-for-windows/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-16T02:28:23+00:00",
       "title": "セキュリティ対策で通販サイト閉店→全面刷新へ ホームセンターのDCM「現行システムは老朽化」",
       "description": "「現行システムの老朽化および将来的なセキュリティ基準のさらなる高度化に対応する」ため、新サイトに刷新する。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T02:28:00+00:00",
-      "title": "Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能",
-      "description": "Googleが意思決定モデル「Gemini Decision 2」を現地時間の2026年12月15日にリリースしました。前バージョンから性能が向上して第三者機関のベンチマークテストで世界最高性能を記録しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
       "visual": "ai"
     },
     {
