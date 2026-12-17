@@ -1,44 +1,154 @@
 {
-  "updatedAt": "2026-12-17T04:51:34.286277+00:00",
+  "updatedAt": "2026-12-17T11:28:18.237109+00:00",
   "articles": [
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-17T04:40:00+00:00",
-      "title": "AIの計算に使われるGPUの排熱でお湯を沸かしながら収益も得られる給湯器が登場",
-      "description": "AIの計算処理に伴って発生するGPUの排熱を利用してお湯を沸かす給湯器「Superheat I2C」が登場しました。Superheat I2CにはGeForce RTX 4090が2基搭載されており、AIの計算処理を請け負うことで収益を得ることも可能です。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-superheat-i2c/",
+      "time": "2026-12-17T11:00:00+00:00",
+      "title": "「地球上で最も恐ろしいウイルス」とは何なのか？",
+      "description": "ウイルスは他の生物の細胞を利用して複製する微小な構造体で、生物に感染してさまざまな病気を引き起こすことでも知られています。科学系YouTubeチャンネルのKurzgesagtが、「地球上で最も恐ろしいウイルス」について解説する動画を公開しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-most-terrifying-virus-on-earth-hiv/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T10:03:13+00:00",
+      "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
+      "description": "バッファローが外付けSSD30製品やカードリーダー・ライター3製品の値下げを発表した、最低でも現行価格から0.9％、最高で60.1％値下げする。半導体バブルが指摘される中だが、調達環境の変化や企業努力によって価格見直しの余地が生まれたという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-17T04:37:00+00:00",
-      "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
-      "description": "NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-nvidia-autofa/",
+      "time": "2026-12-17T10:01:00+00:00",
+      "title": "『君の名は。』『天気の子』『すずめの戸締まり』の新海誠監督最新作は『窓』で2027年公開予定",
+      "description": "2016年公開の『君の名は。』や2019年公開の『天気の子』、2022年公開の『すずめの戸締まり』といったアニメ映画を手がけてきた新海誠監督の最新作『窓』が2027年公開予定であることが発表されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-makoto-shinkai-window-between-us/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T09:48:23+00:00",
+      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
+      "description": "伊藤忠テクノソリューションズのクラウドサービス「StageCrew」で認証情報の一部が漏えいした。同じIPアドレスから契約企業の別のシステムにも侵入の試みがあり、同社は14日、サービスを全面停止した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T09:39:01+00:00",
+      "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も",
+      "description": "ソニー銀行は12月17日、Webサイトへの不正アクセスで、顧客121人分の氏名や住所、口座番号などが漏えいしたと発表した。同行は該当機能の修正を終えており、今回の件に起因する不正取引は確認していない。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-17T04:30:00+00:00",
-      "title": "ゲームみたいに動ける世界を作れるAI「HappyOyster 1.5」が登場",
-      "description": "中のキャラクターをリアルタイムで動かせる世界を生成するAI「HappyOyster 1.5」がリリースされました。前モデルに比べて映像品質と動きの自然さが向上しているとのことです。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-happyoyster-1-5/",
+      "time": "2026-12-17T09:30:00+00:00",
+      "title": "2026年12月17日のヘッドラインニュース",
+      "description": "バーガーキングから2026年12月18日(金)、直火焼き100％ビーフパティ4枚にクリーミーな特製タルタルソース、キレのある辛さの特製スパイシーソース、そしてケチャップを使用した「ザ・ワンパウンダー 26/27」が登場します。タルタルソースやスパイシーソースでめでたい紅白カラーになっており、総カロリーは1525kcal、総重量は505g。価格は単品が税込24",
+      "url": "https://gigazine.net/news/20261217-headline/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-17T04:30:00+00:00",
-      "title": "AdobeがPhotoshopやLightroomの生成AI機能を一括で無効化できる設定を追加",
-      "description": "Adobeは2026年12月16日に、LightroomやPhotoshopなどのCreative Cloudアプリに搭載された「AIによる生成機能」をすべてオフにする新しい設定を導入すると発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-adobe-generative-ai/",
+      "time": "2026-12-17T09:27:00+00:00",
+      "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+      "description": "オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり、PCで進めていた作業を外出先で引き継いだりすることが可能です。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T09:23:31+00:00",
+      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+      "description": "PHPの「緊急」脆弱性の修正は、10月の「PHP2Shell」以来3カ月連続。脆弱性の修正に合わせ、サービスを止めてメンテナンスする動きが恒例になりつつある。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T08:35:00+00:00",
+      "title": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル",
+      "description": "ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされているとのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-jev-decision-model/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T08:35:00+00:00",
+      "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+      "description": "Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発",
+      "url": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T08:25:00+00:00",
+      "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場",
+      "description": "2026年12月16日、 メールアドレスやパスワードなどの個人情報が過去に流出していないかを確認できるウェブサービス「Have I Been Pwned」に、音楽ストリーミングサービスのSpotifyが年末に公開する年間まとめ「Spotify Wrapped」のような形式で個人情報の流出履歴を振り返ることができる「Pwned Rewind」が登場しました。続",
+      "url": "https://gigazine.net/news/20261217-pwned-rewind/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T08:00:00+00:00",
+      "title": "カルピスソーダに手摘み完熟イチゴ果汁を加えた「カルピスソーダ紅苺」はカルピスとイチゴの甘酸っぱさがマッチした幸福感のある味わいでした",
+      "description": "おなじみのカルピスソーダに手摘み完熟イチゴ果汁を使用したという「カルピスソーダ紅苺(べにいちご)」が2026年12月15日に登場したので、実際に購入して味わってみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-calpis-soda-beni-ichigo/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T07:20:00+00:00",
+      "title": "ラトニック商務長官の公聴会を前に舞台裏の争いが激化",
+      "description": "NVIDIA製半導体が中国に不正に渡っていた件などをめぐって、ハワード・ラトニック商務長官が現地時間12月17日(木)に公聴会に出席します。この公聴会を巡って舞台裏で激しい戦いが繰り広げられています。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-lutnick-congressional-hearing-opposition-research/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T04:52:50+00:00",
+      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
+      "description": "「緊急」と評価した問題は「既定でない設定か、一般的でない構成を必要とする」としている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T04:32:43+00:00",
+      "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
+      "description": "米4州の司法長官が12月16日、オープンAIや中国のディープシークなどAI大手を提訴し、外部機関が安全性を評価・監督する仕組みを整えない限り、高リスクなAIモデルの開発や公開を停止するよう求めた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
       "visual": "ai"
     },
     {
@@ -54,61 +164,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T03:56:00+00:00",
-      "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
-      "description": "画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-comfy-tatami/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T03:25:00+00:00",
-      "title": "「果物不足」が塩分の摂り過ぎよりも早死にや健康寿命の損失につながっているとの調査結果",
-      "description": "世界中の204の国と地域を対象にした食生活と健康に関する大規模調査で、2023年には世界中で700万人以上が不健康な食生活が原因で死亡していることが推定されました。また、塩分の摂り過ぎよりも「果物不足」が早死にや健康寿命の損失につながっていることも明らかになっています。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-not-eating-fruit-lost-healthy-life/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-17T03:18:42+00:00",
       "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
       "description": "契約の署名者などの個人情報の一部と、一部の契約書の情報が第三者に閲覧されたか、その恐れがある。",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T03:16:00+00:00",
-      "title": "大量のメディアコンテンツにリンクし著作権侵害が指摘されていたウェブサイト「Anna’s Archive」が閉鎖される",
-      "description": "書籍を中心にメディアコンテンツのデータを集約し、「人類史上最大のシャドウライブラリ」を自称していたウェブサイトの「Anna’s Archive」が、「強制執行措置と思われるもの」を受けてサーバーへのアクセスが困難になったためサービスを終了すると発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-annas-archive-end/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T03:05:00+00:00",
-      "title": "Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も",
-      "description": "Apple初の複合現実(MR)ヘッドセットである「Apple Vision Pro」の在庫が尽きかけているとBloombergが報じています。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T02:54:00+00:00",
-      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
-      "description": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
       "visual": "ai"
     },
     {
@@ -134,71 +194,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T01:32:25+00:00",
-      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
-      "description": "システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。2022年ごろからこの脆弱性を把握していたが、脆弱性診断で判定が「中」や「Low」だったことや、切り替えに大規模なシステム改修が必要だったことなどから修正が行われず、不正アクセスを招いたという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T01:20:39+00:00",
-      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
-      "description": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T00:05:30+00:00",
-      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
-      "description": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "GIGAZINE",
       "time": "2026-12-17T00:00:00+00:00",
       "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
       "description": "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています。動画や画像を高画質化する「Aiarty V",
       "url": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T23:17:01+00:00",
-      "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
-      "description": "ログイン用パスワードは暗号化していたが「元のパスワードを割り出されるおそれがある」とし、対象ユーザーのパスワードをリセットした。全ユーザーにパスワードの変更を呼び掛けている。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T23:10:00+00:00",
-      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
-      "description": "プログラミング未経験の税理士がAIで記帳システムを自作し、市販の仕訳サービスの契約を縮小した。事務所は今も職員の募集を続ける。税理士事務所で人に残る仕事と、市販SaaSの行方をどう見るか、本人に聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T23:00:00+00:00",
-      "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
-      "description": "グラスと端末のセットで22万9800円。Android XRを載せた初のグラス「XREAL AURA」は、仮想空間に手を伸ばして操作できる“真のARグラス”だ。空間コンピューティングというくらいだから仕事にも使いたい。キーボードをつないで原稿執筆を試し、MacBook Proの拡張ディスプレイとしても試した。さて、どこまで仕事になるのか。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
       "visual": "ai"
     },
     {
