@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-16T23:31:09.118250+00:00",
+  "updatedAt": "2026-12-17T04:51:34.286277+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T04:40:00+00:00",
+      "title": "AIの計算に使われるGPUの排熱でお湯を沸かしながら収益も得られる給湯器が登場",
+      "description": "AIの計算処理に伴って発生するGPUの排熱を利用してお湯を沸かす給湯器「Superheat I2C」が登場しました。Superheat I2CにはGeForce RTX 4090が2基搭載されており、AIの計算処理を請け負うことで収益を得ることも可能です。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-superheat-i2c/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T04:37:00+00:00",
+      "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
+      "description": "NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-nvidia-autofa/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T04:30:00+00:00",
+      "title": "ゲームみたいに動ける世界を作れるAI「HappyOyster 1.5」が登場",
+      "description": "中のキャラクターをリアルタイムで動かせる世界を生成するAI「HappyOyster 1.5」がリリースされました。前モデルに比べて映像品質と動きの自然さが向上しているとのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-happyoyster-1-5/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T04:30:00+00:00",
+      "title": "AdobeがPhotoshopやLightroomの生成AI機能を一括で無効化できる設定を追加",
+      "description": "Adobeは2026年12月16日に、LightroomやPhotoshopなどのCreative Cloudアプリに搭載された「AIによる生成機能」をすべてオフにする新しい設定を導入すると発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-adobe-generative-ai/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T04:22:34+00:00",
+      "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
+      "description": "日本ピザハットは12月16日、オンライン注文サービスに関連するシステムへの不正アクセスで、顧客データ407万4382件が漏えいしたと発表した。追加調査でカード番号の下4桁と有効期限の漏えいも確認した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T03:56:00+00:00",
+      "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
+      "description": "画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリアルを生成することができます。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-comfy-tatami/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T03:25:00+00:00",
+      "title": "「果物不足」が塩分の摂り過ぎよりも早死にや健康寿命の損失につながっているとの調査結果",
+      "description": "世界中の204の国と地域を対象にした食生活と健康に関する大規模調査で、2023年には世界中で700万人以上が不健康な食生活が原因で死亡していることが推定されました。また、塩分の摂り過ぎよりも「果物不足」が早死にや健康寿命の損失につながっていることも明らかになっています。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-not-eating-fruit-lost-healthy-life/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T03:18:42+00:00",
+      "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
+      "description": "契約の署名者などの個人情報の一部と、一部の契約書の情報が第三者に閲覧されたか、その恐れがある。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T03:16:00+00:00",
+      "title": "大量のメディアコンテンツにリンクし著作権侵害が指摘されていたウェブサイト「Anna’s Archive」が閉鎖される",
+      "description": "書籍を中心にメディアコンテンツのデータを集約し、「人類史上最大のシャドウライブラリ」を自称していたウェブサイトの「Anna’s Archive」が、「強制執行措置と思われるもの」を受けてサーバーへのアクセスが困難になったためサービスを終了すると発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-annas-archive-end/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T03:05:00+00:00",
+      "title": "Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も",
+      "description": "Apple初の複合現実(MR)ヘッドセットである「Apple Vision Pro」の在庫が尽きかけているとBloombergが報じています。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T02:54:00+00:00",
+      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
+      "description": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。続きを読む...",
+      "url": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T02:34:06+00:00",
+      "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+      "description": "AppleとMicron Technologyは、Appleの自社製5Gモデム向けメモリで提携を拡大すると発表した。約85億ドルの資金コミットメントを含み、2028年からバージニア州の工場で米国初の低消費電力DRAM「LPDDR5X」を生産する。AI向けHBM増産でメモリ供給が逼迫する中、国内調達を強化する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T01:57:52+00:00",
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "description": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要望を受けた措置で、2027年1月には「Illustrator」などにも拡大する計画だ。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T01:32:25+00:00",
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導",
+      "description": "システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。2022年ごろからこの脆弱性を把握していたが、脆弱性診断で判定が「中」や「Low」だったことや、切り替えに大規模なシステム改修が必要だったことなどから修正が行われず、不正アクセスを招いたという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T01:20:39+00:00",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "description": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T00:05:30+00:00",
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "description": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T00:00:00+00:00",
+      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "description": "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています。動画や画像を高画質化する「Aiarty V",
+      "url": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -29,176 +199,6 @@
       "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
       "description": "グラスと端末のセットで22万9800円。Android XRを載せた初のグラス「XREAL AURA」は、仮想空間に手を伸ばして操作できる“真のARグラス”だ。空間コンピューティングというくらいだから仕事にも使いたい。キーボードをつないで原稿執筆を試し、MacBook Proの拡張ディスプレイとしても試した。さて、どこまで仕事になるのか。",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T23:00:00+00:00",
-      "title": "わずか20秒でパンが焼ける出力1万2000Wの超強力トースターを自作してみた結果",
-      "description": "一般的な家庭用トースターの10倍以上という、とんでもない出力を備えた「1万2000Wの超強力トースター」を自作した猛者が現れました。パンをわずか数十秒で焼き上げることを目指して製作されたこのトースターで、実際に食パンを焼く実験の一部始終が公開されています。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-12kw-toaster-bread/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T22:41:12+00:00",
-      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明",
-      "description": "システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。2022年ごろからこの脆弱性を把握していたが、脆弱性診断で判定が「中」や「Low」だったことや、切り替えに大規模なシステム改修が必要だったことなどから修正が行われず、不正アクセスを招いたという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T22:28:11+00:00",
-      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
-      "description": "Googleは、世界のK-12の学校管理者や保護者が、「AIによる概要」「AIモード」「Googleレンズ」を省いたGoogle検索を選べるようにすると発表した。米連邦取引委員会（FTC）との合意を受けた措置で、Googleは児童オンラインプライバシー保護法（COPPA）違反を巡り、過去最高の10億ドルの支払いに合意した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T21:44:56+00:00",
-      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
-      "description": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T21:00:00+00:00",
-      "title": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
-      "description": "VRAMShareはNVIDIAおよびAMDのGPU間でVRAMを直接共有できるようにするソフトウェアです。CUDA P2P接続が利用できない環境下で異なる世代のNVIDIAカード間、NVIDIAカードとAMD Radeonカード間、もしくはIntel Core CPU搭載PCに組み込まれた任意の2枚のカードの連携を強化します。llama.cpp・PyTor",
-      "url": "https://gigazine.net/news/20261217-vramshare/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T14:00:00+00:00",
-      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
-      "description": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で",
-      "url": "https://gigazine.net/news/20261216-open-artifacts/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T13:00:00+00:00",
-      "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
-      "description": "近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。経済紙のBloombergが、国際的な犯罪組織がAIや仮想通貨マイニングに使われるハードウェアを盗もうとする動きが活発化していると報じました。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T12:00:00+00:00",
-      "title": "メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し",
-      "description": "メモリ価格の高騰と供給不足により、一度流通・使用されたメモリを回収し、メーカーや販売店独自の基準で検査・選別して正常動作を確認したうえで再利用する「再生メモリ」を搭載したスマートフォンの出荷が増えています。市場調査会社のCounterpoint Researchが2026年12月14日に公開したレポートでは、再生メモリを搭載したスマートフォンの出荷台数は20",
-      "url": "https://gigazine.net/news/20261216-refurbished-memory-2027/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T11:00:00+00:00",
-      "title": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
-      "description": "OpenAIで働くソフトウェアエンジニアのライリー・ウォルツ氏が、「AIエージェントを使ってオンライン大学で準学士号を取得した」と報告しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T10:55:00+00:00",
-      "title": "「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言",
-      "description": "AI企業・Anthropicは最も強力なAIモデルによる壊滅的なリスクに政府がどのように対処すべきかについて、2026年6月に最先端モデルの独立評価を義務付けることを提唱し、2026年9月にはダリオ・アモデイCEOが開発者に対し「社内の安全担当者と同等のアクセス権限を持つ評価担当者を社内に配置するべき」など主張しました。12月15日には新たに、業界全体で外部",
-      "url": "https://gigazine.net/news/20261216-anthropic-policy-principles/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T10:46:00+00:00",
-      "title": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
-      "description": "日本コンテンツの海外展開の促進と海賊版対策を目的に設立された団体「一般社団法人コンテンツ海外流通促進機構(CODA)」は、刑事摘発されて閉鎖された海賊版サイトのURLを取得し、公式のコンテンツに誘導するページとして利用し始めたことを発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-coda-pirates-domains/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T10:00:00+00:00",
-      "title": "自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習",
-      "description": "comma.aiが提供するオープンソースの自動運転システム「openpilot」は、「openpilot 0.1 alpha」が初めてリリースされてから10年を経て、ついに「openpilot 1.0」が公開されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-openpilot-1-0/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-16T09:48:00+00:00",
-      "title": "2026年12月16日のヘッドラインニュース",
-      "description": "2026年12月16日から松のやで「有頭大海老フライ」が食べられるようになりました。通常の海老フライより大きな尾頭付きの海老を豪快に揚げた一品で、頭から尻尾まで丸ごと楽しめます。定食の価格は税込1390円です。続きを読む...",
-      "url": "https://gigazine.net/news/20261216-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T03:29:50+00:00",
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-      "description": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T03:08:12+00:00",
-      "title": "「年賀状離れ」加速か 2027年は企業の約7割が「出さない」 個人情報リスク懸念も",
-      "description": "東京商工リサーチが4935社を対象に実施した調査で、2027年の年賀状を出す企業は32.6％、出さない理由は「必要性を感じないから」（54.3％）が最多だった。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T03:01:15+00:00",
-      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
-      "description": "プログラミング未経験の税理士がAIで記帳ツールを約1カ月で自作した。稼働後は不具合が相次ぎ、7月だけで修正や改善に約100時間。“保守地獄”に陥っても手入力に戻らなかった理由と立て直しの過程を聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-16T03:00:00+00:00",
-      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
-      "description": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証し",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
       "visual": "ai"
     },
     {
