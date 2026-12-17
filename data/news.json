@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-17T11:28:18.237109+00:00",
+  "updatedAt": "2026-12-17T17:18:48.032278+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T14:00:00+00:00",
+      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+      "description": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit wor",
+      "url": "https://gigazine.net/news/20261217-orca/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T12:00:00+00:00",
+      "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
+      "description": "iPhoneではあるアプリから「連絡先」や「写真」など別アプリの情報にアクセスする場合、ユーザーからの許可が必要となります。アプリによるカメラへのアクセスを「許可しない」とした選択した場合でも、アプリがライブカメラ映像を受信することを止めることができない脆弱性「CVE-2026-86990」を、セキュリティエンジニアのordinal0さんが報告しました。続き",
+      "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -109,26 +129,6 @@
       "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場",
       "description": "2026年12月16日、 メールアドレスやパスワードなどの個人情報が過去に流出していないかを確認できるウェブサービス「Have I Been Pwned」に、音楽ストリーミングサービスのSpotifyが年末に公開する年間まとめ「Spotify Wrapped」のような形式で個人情報の流出履歴を振り返ることができる「Pwned Rewind」が登場しました。続",
       "url": "https://gigazine.net/news/20261217-pwned-rewind/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T08:00:00+00:00",
-      "title": "カルピスソーダに手摘み完熟イチゴ果汁を加えた「カルピスソーダ紅苺」はカルピスとイチゴの甘酸っぱさがマッチした幸福感のある味わいでした",
-      "description": "おなじみのカルピスソーダに手摘み完熟イチゴ果汁を使用したという「カルピスソーダ紅苺(べにいちご)」が2026年12月15日に登場したので、実際に購入して味わってみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-calpis-soda-beni-ichigo/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T07:20:00+00:00",
-      "title": "ラトニック商務長官の公聴会を前に舞台裏の争いが激化",
-      "description": "NVIDIA製半導体が中国に不正に渡っていた件などをめぐって、ハワード・ラトニック商務長官が現地時間12月17日(木)に公聴会に出席します。この公聴会を巡って舞台裏で激しい戦いが繰り広げられています。続きを読む...",
-      "url": "https://gigazine.net/news/20261217-lutnick-congressional-hearing-opposition-research/",
       "visual": "ai"
     },
     {
