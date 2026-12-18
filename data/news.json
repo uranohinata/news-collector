@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-18T13:11:41.402783+00:00",
+  "updatedAt": "2026-12-18T18:16:40.377364+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-18T14:00:00+00:00",
+      "title": "Firebase Local Emulator Suiteの高速な代替ツール「Firenook」、SDK・ポートはそのまま使えて公式計測では書き込み速度約40倍・メモリ使用量約10分の1",
+      "description": "Googleのアプリ開発基盤Firebaseのローカル開発に使われる公式のFirebase Local Emulator Suiteは、Firestoreなど主要なエミュレーターがJava環境に依存しており、開発者からは高スペックPCでもメモリ不足によるデータ消失や管理画面の古さが課題に挙げられていました。こうした不満を解消するためにプログラミング言語のRu",
+      "url": "https://gigazine.net/news/20261218-firenook/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -139,16 +149,6 @@
       "title": "イスラエルのスパイウェアメーカー・CandiruがWeChat(微信)アプリを標的としたゼロクリック攻撃「BADFRIEND」を開発していたことが判明",
       "description": "イスラエルのテルアビブに本拠を置くスパイウェアメーカー・Candiruが、テンセント(騰訊)が運営し中国を中心に10億人以上のユーザーを抱えるSNS「WeChat(微信)」のAndroidアプリを狙ったゼロクリック攻撃コードを開発していたことがわかりました。脆弱性に気付いたトロント大学・Citizen Labがテンセントに報告して、サーバーにはパッチが当てら",
       "url": "https://gigazine.net/news/20261218-candiru-developed-exploit-in-wechat-app/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-18T06:45:00+00:00",
-      "title": "メモリ不足が続く中AppleとMicronが1兆3700億円規模の提携を発表しアメリカでのメモリ生産を拡大へ",
-      "description": "Appleと大手メモリメーカーのMicronが、アメリカ国内で生産するメモリの調達を含む約85億ドル(約1兆3700億円)規模の提携を2026年12月16日に発表しました。両社はAppleが独自開発する5Gモデム向けのメモリを共同開発し、2028年に生産を開始する予定とのことです。続きを読む...",
-      "url": "https://gigazine.net/news/20261218-apple-micron-partnership/",
       "visual": "ai"
     },
     {
