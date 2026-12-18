@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-17T21:26:32.770849+00:00",
+  "updatedAt": "2026-12-18T00:54:25.654216+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-18T00:00:00+00:00",
+      "title": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
+      "description": "Premiereにβ搭載されたAIアシスタントは、チャットで頼むだけでクリップの整理や仕上げのチェックをこなす。だが開発陣が目指すのは、編集そのものの自動化ではないという。外部のAIからPremiereを操作できる道も開かれる中、あえて専用のアシスタントを持つ意味はどこにあるのか。来日したAdobeのキーマンに聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T23:00:00+00:00",
+      "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+      "description": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T23:00:00+00:00",
+      "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+      "description": "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス氏が解説しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261218-ai-miserable/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T22:58:58+00:00",
+      "title": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+      "description": "脆弱性を10月に認識。13社のうち8社では修正の適用が完了したが、適用が完了していない金融機関で不正アクセスが行われた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T22:15:28+00:00",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+      "description": "対象は、2003年7月24日から2026年12月16日までの顧客情報と配送情報。PCゲームや追加ダウンロードコンテンツ用のデジタルコードの一部（販売済み含む）も漏えいした可能性がある。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-17T22:10:50+00:00",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "description": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-17T22:00:00+00:00",
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "description": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。続きを読む...",
+      "url": "https://gigazine.net/news/20261218-opensky/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -114,81 +184,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T08:35:00+00:00",
-      "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
-      "description": "Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発",
-      "url": "https://gigazine.net/news/20261217-google-gemini-titanium/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-17T08:25:00+00:00",
-      "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場",
-      "description": "2026年12月16日、 メールアドレスやパスワードなどの個人情報が過去に流出していないかを確認できるウェブサービス「Have I Been Pwned」に、音楽ストリーミングサービスのSpotifyが年末に公開する年間まとめ「Spotify Wrapped」のような形式で個人情報の流出履歴を振り返ることができる「Pwned Rewind」が登場しました。続",
-      "url": "https://gigazine.net/news/20261217-pwned-rewind/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-17T04:52:50+00:00",
       "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響",
       "description": "「緊急」と評価した問題は「既定でない設定か、一般的でない構成を必要とする」としている。",
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T04:32:43+00:00",
-      "title": "米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求",
-      "description": "米4州の司法長官が12月16日、オープンAIや中国のディープシークなどAI大手を提訴し、外部機関が安全性を評価・監督する仕組みを整えない限り、高リスクなAIモデルの開発や公開を停止するよう求めた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T04:22:34+00:00",
-      "title": "ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も",
-      "description": "日本ピザハットは12月16日、オンライン注文サービスに関連するシステムへの不正アクセスで、顧客データ407万4382件が漏えいしたと発表した。追加調査でカード番号の下4桁と有効期限の漏えいも確認した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T03:18:42+00:00",
-      "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
-      "description": "契約の署名者などの個人情報の一部と、一部の契約書の情報が第三者に閲覧されたか、その恐れがある。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T02:34:06+00:00",
-      "title": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
-      "description": "AppleとMicron Technologyは、Appleの自社製5Gモデム向けメモリで提携を拡大すると発表した。約85億ドルの資金コミットメントを含み、2028年からバージニア州の工場で米国初の低消費電力DRAM「LPDDR5X」を生産する。AI向けHBM増産でメモリ供給が逼迫する中、国内調達を強化する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-17T01:57:52+00:00",
-      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-      "description": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要望を受けた措置で、2027年1月には「Illustrator」などにも拡大する計画だ。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
       "visual": "ai"
     },
     {
