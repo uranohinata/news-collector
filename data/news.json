@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-19T01:30:09.099076+00:00",
+  "updatedAt": "2026-12-19T06:53:23.042356+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-19T06:00:00+00:00",
+      "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦 “鬼門”といわれた検査の行方は",
+      "description": "納車から5年、筆者のModel 3が2回目の車検を迎えました。今回は生まれて初めて、自らクルマを運輸支局に持ち込む「ユーザー車検」に挑戦。予約から書類の準備、約1時間の行列、そして検査レーンで求められた“テスラならではの操作”まで、初めてでも慌てないための注意点をお届けします。気になる総費用は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-19T04:15:00+00:00",
+      "title": "アニメ『カグラバチ』PV第1弾＆キービジュアル公開、「復讐」の物語と美麗な剣戟描写のネオジャパニーズ刀アクション開幕",
+      "description": "「週刊少年ジャンプ」連載作品を原作としたアニメ『カグラバチ』が2027年4月3日からテレ東系の新アニメ枠「ドアニ」で放送されることが、2026年12月19日(土)に開催された「ジャンプフェスタ2027」スーパーステージの中で発表されました。第1弾PVとキービジュアルも公開されています。続きを読む...",
+      "url": "https://gigazine.net/news/20261219-kagurabachi-anime-pv/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-19T04:00:00+00:00",
+      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "description": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-19T04:00:00+00:00",
+      "title": "Appleは特許紛争で2ドル支払うことに",
+      "description": "Appleは無線通信技術に関する特許を侵害したとして、訴訟を提起されています。当初、Appleは1億1070万ドル(約178億9900万円)の損害賠償を命じられていましたが、担当判事はこの評決を覆し、2ドル(約320円)の支払いを命じました。続きを読む...",
+      "url": "https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-19T03:00:00+00:00",
+      "title": "ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」",
+      "description": "オライリーメディアの創業者ティム・オライリー氏はジョンズ・ホプキンス大学での講演にあたり、40年以上にわたるシリコンバレーでの経験に基づき、シリコンバレーの経済学が「価値創造」から「価値抽出」へと変貌した経緯についての考察を披露しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261219-what-happened-to-silicon-valley/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -124,41 +174,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-18T09:59:00+00:00",
-      "title": "2026年12月18日のヘッドラインニュース",
-      "description": "2027年に40周年を迎えるスクウェア・エニックスの大人気RPG「ファイナルファンタジー」(FF)シリーズとケンタッキー・フライド・チキン(KFC)の大型コラボレーション企画が発表されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261218-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-18T09:36:06+00:00",
       "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
       "description": "メルカリは、グループ3社のサービス利用状況を管理する社内システムから、顧客情報が流出した可能性があると発表した。APIの設定不備が原因で、対象には顧客7216人分の氏名や住所、電話番号などが含まれる。",
       "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-18T09:35:00+00:00",
-      "title": "14インチノートPCで世界最軽量の「FMV Note U(UX-L3B)」実機フォトレビュー、小型軽量ACアダプタを合わせても約770g",
-      "description": "富士通は2026年10月に5シリーズ11機種の新しいノートPCを発表しました。そのうち、軽さと性能を両立したモバイルノートPC「FMV Note U」シリーズの中でも世界最軽量のモデルとうたう「FMV Note U(UX-L3B)」を借りることができたので、使い心地を体感してみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261218-fmv-note-u/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-18T08:38:00+00:00",
-      "title": "サクサクのビスケットでクリーミーな紅茶風味が広がる森永の「ホワイトチョコチップクッキー＜ミルクティー＞」試食レビュー",
-      "description": "森永のビスケットシリーズから、ミルクと紅茶を感じるクッキー生地にホワイトチョコチップが練り込まれた「ホワイトチョコチップクッキー＜ミルクティー＞」が2026年12月1日に登場しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261218-white-chocolate-chip-cookies-milk-tea/",
       "visual": "ai"
     },
     {
@@ -179,26 +199,6 @@
       "title": "Google検索、ログインしないと4ページ目が見られない？ 報告相次ぐ 同社「定期的に対策を講じている」",
       "description": "Google検索でアカウントにログインせずに検索結果の4ページ目を開こうとすると、ログインを求められるという報告が、XをはじめとするSNSで相次いでいる。米GoogleはITmedia NEWSの取材に対して、検索結果の続きを表示する際、ログインを求める仕組みがあることを認めた。",
       "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004188/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-18T04:59:56+00:00",
-      "title": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる",
-      "description": "セキュリティ対策が大きな課題になる中、人材が手薄になる年末年始にサービスを「計画停止」する企業や団体が相次いでいる。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-18T03:15:47+00:00",
-      "title": "Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ 今すぐ更新を",
-      "description": "JSONを送れる遠隔の攻撃者が、認証なしでプロセスをクラッシュさせたり、サーバ上で任意のコードを実行したりできる恐れがあるという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
       "visual": "ai"
     },
     {
