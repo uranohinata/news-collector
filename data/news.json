@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-19T20:55:34.323612+00:00",
+  "updatedAt": "2026-12-19T23:44:36.097651+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-19T23:17:45+00:00",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "description": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-19T23:00:00+00:00",
+      "title": "愛犬が欲しがるクリスマスプレゼントとは一体何か？",
+      "description": "親しい人にプレゼントを贈るクリスマスには、ペットにもプレゼントをあげたくなるものです。動物福祉の専門家が「犬が本当に喜ぶプレゼント」について考察しました・What gift does your dog really want for Christmas?https://theconversation.com/what-gift-does-your-dog-r",
+      "url": "https://gigazine.net/news/20261220-gift-for-dog/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-19T22:32:15+00:00",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "description": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -169,36 +199,6 @@
       "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
       "description": "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています。研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています。続きを読む...",
       "url": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-18T22:33:36+00:00",
-      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "description": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-18T21:00:00+00:00",
-      "title": "2027年冬開始の新作アニメ一覧",
-      "description": "放送・配信中のアニメが終わり、入れ替わりに新たな作品が始まる時期がやってきました。2026年秋(2026年12月～2027年2月ごろ)に始まるアニメの数は記事作成時点集計で82本。近年の傾向に違わず多めです。続きを読む...",
-      "url": "https://gigazine.net/news/20261219-anime-2027winter/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-18T12:31:04+00:00",
-      "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】",
-      "description": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
       "visual": "ai"
     },
     {
