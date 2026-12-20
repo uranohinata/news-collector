@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-19T23:44:36.097651+00:00",
+  "updatedAt": "2026-12-20T03:52:25.713050+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-20T03:00:00+00:00",
+      "title": "「車の運転」が心臓に与える隠れた影響とは？",
+      "description": "自動車を運転している時間のほとんどは席に座ってハンドルに手を置いており、活動量自体はソファや椅子に座っている時とあまり変わりません。ところが、運転はドライバーの「心臓」に隠れた影響を与えるという研究結果が報告されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261220-driving-car-hidden-effect-heart/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-20T00:00:00+00:00",
+      "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
+      "description": "2026年12月18日、AmazonがZiplineと提携し、主に2027年から開始予定のAmazon Nowの30分配送サービス向けに、アメリカ全土でドローン配送を行う契約を締結しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -174,31 +194,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-19T03:00:00+00:00",
-      "title": "ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」",
-      "description": "オライリーメディアの創業者ティム・オライリー氏はジョンズ・ホプキンス大学での講演にあたり、40年以上にわたるシリコンバレーでの経験に基づき、シリコンバレーの経済学が「価値創造」から「価値抽出」へと変貌した経緯についての考察を披露しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261219-what-happened-to-silicon-valley/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-19T01:00:00+00:00",
       "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？",
       "description": "筆記具のペンのように、いつでも取り出して撮れるカメラ。そんな発想で1959年に生まれた「PEN」が、OM SYSTEMの名を冠して帰ってきた。今回はファインダーを載せ、PENとして初めて雨にも強くなった。スマホで写真を始めた人が「次はカメラで撮りたい」と思ったとき、これはちょうどいい1台なのか。雨の日の彼岸花からうちの黒猫まで、街に連れ出して確かめた。",
       "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-18T23:00:00+00:00",
-      "title": "メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果",
-      "description": "報道の影響力は強く、自殺リスクの高い人はメディアの自殺報道後に同様の行動を起こすリスクが高まるとされています。研究により、報道の方法を調整することで人の命を救える可能性があることが示唆されています。続きを読む...",
-      "url": "https://gigazine.net/news/20261219-media-reducing-suicidal/",
       "visual": "ai"
     },
     {
