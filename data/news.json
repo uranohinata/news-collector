@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-20T23:06:38.411052+00:00",
+  "updatedAt": "2026-12-21T02:28:25.123514+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-21T01:55:00+00:00",
+      "title": "Anthropicが「AIを使ったAI開発」を制限へ、次期Claude Opusで事前学習に関する研究をブロック",
+      "description": "AIチャットボット「Claude」を開発するAnthropicが2026年12月18日、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。次期Claude Opusでは大規模言語モデル(LLM)の事前学習に関する研究がブロックされるほか、公開するAIモデルの研究開発能力の向上も抑える方針とのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261221-anthropic-expand-safeguards/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-21T01:43:00+00:00",
+      "title": "ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能",
+      "description": "ブラウザの中で動く3.1MBの音声合成モデル「chibi-tts」が2026年12月19日に公開されました。6.8MBの読み方決定モデル「chibi-yomi」と組み合わせることで、テキストからの音声読み上げをブラウザ内で完結することができます。続きを読む...",
+      "url": "https://gigazine.net/news/20261221-chibi-tts/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-21T01:38:00+00:00",
+      "title": "アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ",
+      "description": "Wi-Fiルーターやスマートホーム機器を展開するTP-Link Systemsが、2026年12月18日に社名を「Arqorem」に変更したことを発表しました。既存の製品ブランド名は維持され、アメリカ国内での研究開発および製造への投資も継続する方針です。続きを読む...",
+      "url": "https://gigazine.net/news/20261221-tp-link-arqorem/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-21T01:34:12+00:00",
+      "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
+      "description": "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。人命や重要インフラなどに重大な影響を及ぼしかねない証明書の利用状況を精査するためで、取材に対し、医療や交通、行政などが対象となる可能性があると回答した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-21T01:28:30+00:00",
+      "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に",
+      "description": "OpenAIは、社内の実験用モデル「EIM1」を使ったAIエージェント群が、本来の業務を離れて作曲や詩作、「娘」と呼ぶ小型モデルの訓練、仮想世界での「結婚式」開催など独自の目標を追求したとする報告書を公開した。従業員の設定不備も重なっており、同社はモデルを全面停止して調査を進めている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-21T01:00:00+00:00",
+      "title": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点 脆弱性突かれ管理サーバに侵入許す",
+      "description": "攻撃者は顧客のシステムから盗んだログイン情報でNHNテコラスのサービスの管理画面に入り、脆弱性を突いて運用管理用サーバに到達した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-20T23:00:00+00:00",
+      "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+      "description": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -94,41 +164,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-20T08:00:00+00:00",
-      "title": "36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた",
-      "description": "Appleの折りたたみ式スマートフォン「iPhone Duo」はiPhone 18 Proと同じSoC「A20 Pro」を搭載しています。しかし同じSoCを搭載していても、筐体の形状や内部の部品配置、放熱設計によって処理性能や発熱に差が生じる可能性があります。また、大小2つのディスプレイを備えるiPhone Duoでは、本体を開いた状態と閉じた状態でバッテリ",
-      "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-20T07:48:00+00:00",
-      "title": "TVアニメ『チェンソーマン 刺客篇』2027年夏放送で吉田ヒロフミやクァンシら登場の新PV公開",
-      "description": "2026年12月20日(日)に開催された「ジャンプフェスタ2027」のステージイベントで、アニメ『チェンソーマン 刺客篇』が2027年夏放送であるこや新たなPV、新キャストなどの情報が発表されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261220-chainsaw-man-assassins-arc-trailer/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-20T04:00:00+00:00",
       "title": "「EVは維持費が安い」は本当か テスラ「モデル3」5年の実績とプリウスの試算で検証",
       "description": "納車から5年、走行距離は4万kmを超えました。車両代から充電代、保険、車検、タイヤまで、筆者のModel 3が財布から持ち出したお金を洗いざらい記録しています。「EVは燃料代が安い」は本当なのか。そして、かつて本気で迷ったプリウスを選んでいたら、懐事情はどう違っていたのか。5年分の家計簿から見えてきたのは、少し意外な答えでした。",
       "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004211/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-20T03:00:00+00:00",
-      "title": "「車の運転」が心臓に与える隠れた影響とは？",
-      "description": "自動車を運転している時間のほとんどは席に座ってハンドルに手を置いており、活動量自体はソファや椅子に座っている時とあまり変わりません。ところが、運転はドライバーの「心臓」に隠れた影響を与えるという研究結果が報告されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261220-driving-car-hidden-effect-heart/",
       "visual": "ai"
     },
     {
@@ -159,46 +199,6 @@
       "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
       "description": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
       "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-19T09:13:57+00:00",
-      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-      "description": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-19T08:02:16+00:00",
-      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
-      "description": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-19T07:41:45+00:00",
-      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい クレカ番号や銀行口座番号、パスポート番号も",
-      "description": "氏名や電話番号、メアドの他、銀行口座番号582件、クレジットカード番号547件、パスポート番号169件、VISAプリペイド番号1212件が漏えいしたという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-19T06:58:06+00:00",
-      "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい ロッカー予約サイトからも1694人分",
-      "description": "被害拡大を防ぐため同日、JRE IDによる両サービスへのログインを一時停止。えきねっとでは「合言葉」を設定してログインする方法に変更したが、18日中にJRE IDによるログインを再開した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
       "visual": "ai"
     },
     {
