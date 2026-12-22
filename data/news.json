@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-22T08:42:53.216918+00:00",
+  "updatedAt": "2026-12-22T16:30:14.313012+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T13:50:00+00:00",
+      "title": "実写映画版「ゼルダの伝説」の最初のトレーラーがついに公開、新キャストも続々発表＆公開日は2027年4月29日に決定",
+      "description": "任天堂は2023年11月に実写映画版「ゼルダの伝説」の企画開発開始を発表し、2025年3月に公開日を発表し、2026年5月には公開日を前倒しすることを発表しました。そんな実写映画版「ゼルダの伝説」の最初のトレーラーが「映画『ゼルダの伝説』Direct 2026.12.22」で放送されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261222-zelda-movie-direct/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T13:30:00+00:00",
+      "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+      "description": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。続きを読む...",
+      "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T12:33:00+00:00",
+      "title": "砂糖＋強炭酸で後味まで爽やかな「三ツ矢冬の贅沢スイート」試飲レビュー",
+      "description": "「三ツ矢サイダー」の冬の新商品として、果糖ブドウ糖液糖を使用せず砂糖だけで甘さを設計した「全糖処方」の強炭酸飲料『三ツ矢冬の贅沢スイート』が2026年12月22日(火)から登場したので、買ってきて飲んでみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261222-mitsuya-winter-sweet/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T12:00:00+00:00",
+      "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
+      "description": "知らないユーザーのGeminiチャットのタイトルを取得する方法を発見したとセキュリティ研究者が報告しました。既にGoogleに報告済みで、修正も済んでいるとのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261222-gemini-chat-title-leak/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-22T11:26:14+00:00",
+      "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
+      "description": "メルカリは、米MetaのAIエージェント「Muse」から商品の出品や管理ができるようになったと発表した。AIとの会話を通じて出品内容の下書き作成から実際の出品、価格や商品情報の変更まで行える。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T11:00:00+00:00",
+      "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
+      "description": "AIの評価を手がけるAndon Labsが、AIエージェントに仮想空間で自動販売機事業を1年間経営させ、その経営能力を評価するベンチマーク「Vending-Bench 3」を公開しました。19種類のAIモデルを対象にテストした結果、OpenAIの「GPT-6.3 Astra」が2位の「Claude Fable 5.2」の5倍以上に相当する事業価値を達成しまし",
+      "url": "https://gigazine.net/news/20261222-vending-bench-3/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T10:12:00+00:00",
+      "title": "2026年12月22日のヘッドラインニュース",
+      "description": "「AnimeJapan 2027」で発表される「第10回アニメ化してほしいランキング」の投票が本日・12月22日(火)からスタートしました。続きを読む...",
+      "url": "https://gigazine.net/news/20261222-headline/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-22T10:02:39+00:00",
+      "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+      "description": "スマートバンクは12月22日、AIエージェント専用プリペイドカードの提供を通じて見えた、AIによる決済の課題を発表した。店側がAIの決済をbotと判定して断るケースや、どのAIが払ったのかを明細で区別できない問題があるという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T10:00:00+00:00",
+      "title": "AIエージェントのログを提供しオープンモデルの開発を加速させる「commontraces」",
+      "description": "AIエージェントのトレースを集めたクラウドソーシングコレクション「commontraces」が登場しました。コントリビューターはAIエージェントのトレースをパブリックドメインでアップロードし、ユーザーは誰でも無料でダウンロードして利用することが可能です。続きを読む...",
+      "url": "https://gigazine.net/news/20261222-commontraces/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -34,51 +124,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T06:54:00+00:00",
-      "title": "AIチップの中国向け輸出規制を強化する法案がアメリカ議会両院を通過",
-      "description": "人工知能向けに用いられる半導体の対中輸出規制を強化する内容の「2026年輸出規制近代化法」法案が、アメリカ上院での満場一致での可決に続いて、下院も331対0の満場一致で可決しました。法案はドナルド・トランプ大統領に回され、大統領が署名すると法律として成立します。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-22T06:41:02+00:00",
       "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
       "description": "26日（協定世界時、日本時間27日午前9時）は失効の最終期限。e-Taxは滑り込みでの更新となる。",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T06:00:00+00:00",
-      "title": "Epic Gamesが自社製品をAIに学習させる行為を禁止へ、フォートナイトなど自社ライセンス製品に適用予定",
-      "description": "ゲーム「フォートナイト」などを開発するEpic Gamesがサービス利用規約を更新し、AI学習に関する条項を盛り込んだことが分かりました。Epic Gamesは以前から積極的にAIの導入を進めているため、一部では「自分たちはAIを使うのに他人から使われるのは嫌なのか」と反発する声が上がりましたが、CEOは「理由がある」として反論しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-epic-games-ai-training-tos/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T05:00:00+00:00",
-      "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-      "description": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練されてわかりやすくなっているほか、「他のAI",
-      "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T04:46:00+00:00",
-      "title": "イーロン・マスクが「Xは投稿の質だけが重要であるべき」と主張してPV数やいいね数など全指標の非表示化を示唆",
-      "description": "Xでは「投稿がどれだけ表示されたか」をはじめ返信数・リポスト数・いいね数・ブックマーク数が公開されていますが、イーロン・マスク氏が「重要なのは投稿の質」と述べ、今後メインフィードですべての数値を非表示にすることを示唆しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-x-engagement-score-hiding/",
       "visual": "ai"
     },
     {
@@ -94,16 +144,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T04:32:00+00:00",
-      "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
-      "description": "中国企業のMoonshot AIがAIモデル「Kimi K3.2 Flash」を発表しました。Kimiシリーズで初のコスト効率を重視したFlashモデルです。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-22T04:21:24+00:00",
       "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
@@ -114,31 +154,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T04:00:00+00:00",
-      "title": "Appleが日本でサードパーティー製スマートウォッチからiPhoneのメッセージ通知に直接返信できる機能を2027年に開放予定",
-      "description": "日本の公正取引委員会は2026年12月18日、「スマートフォンにおいて利用される特定ソフトウェアに係る競争の促進に関する法律(スマホソフトウェア競争促進法/スマホ法)」の全面施行から1年を迎え、その成果と課題をまとめた「スマホ法競争監視報告2026」を公表しました。その報告書でAppleが2027年にサードパーティー製スマートウォッチからiPhoneのメッセ",
-      "url": "https://gigazine.net/news/20261222-apple-iphone-smart-watch-japan/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-22T03:53:48+00:00",
       "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出 クリスマス前にサービス停止",
       "description": "2度にわたり不正アクセス受け、ユーザー情報が閲覧したか流出した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T03:43:00+00:00",
-      "title": "Googleが「AI検索により元記事のクリック数が大幅に減少」したことを認める記事を削除、理由は編集上のミス",
-      "description": "Googleが検索に「AIによる概要」や「AIモード」といったAI機能を統合するにつれ、ウェブサイトの運営者からはトラフィックの減少が報告されていますが、Googleの検索責任者は「AI機能の導入後も検索クリックの総量は安定している」と主張していました。新たに、GoogleのクラウドコンピューティングサービスであるGoogle Cloudの公式ブログに、AI",
-      "url": "https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/",
       "visual": "ai"
     },
     {
@@ -169,26 +189,6 @@
       "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に",
       "description": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Mar",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T03:00:00+00:00",
-      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた",
-      "description": "トグルHDの「全エンジニアにDGX Spark配布」から1年。費用対効果は……？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T02:14:07+00:00",
-      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
-      "description": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
       "visual": "ai"
     },
     {
