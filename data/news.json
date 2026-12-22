@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-22T16:30:14.313012+00:00",
+  "updatedAt": "2026-12-22T21:49:12.652091+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-22T21:00:00+00:00",
+      "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
+      "description": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。続き",
+      "url": "https://gigazine.net/news/20261223-pi-roam/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -109,16 +119,6 @@
       "title": "ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能",
       "description": "ウェブサイトに組み込んでブラウザ上でローカル実行できる音声認識モデル「chibi-asr」が登場しました。音声合成モデル「chibi-tts」などと組み合わせることでブラウザ上で動作する音声会話AIを作ることができます。続きを読む...",
       "url": "https://gigazine.net/news/20261222-chibi-asr-llm/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T07:40:00+00:00",
-      "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
-      "description": "AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「他人から学んだことの恩返しにしては良い方法ではない」と痛烈な批判を浴びせています。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
       "visual": "ai"
     },
     {
