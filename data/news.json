@@ -1,24 +1,154 @@
 {
-  "updatedAt": "2026-12-23T01:58:07.507858+00:00",
+  "updatedAt": "2026-12-23T08:39:43.708582+00:00",
   "articles": [
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-23T01:49:00+00:00",
-      "title": "Googleが骨格・体格・表情・関節の動きまで細かく再現できるオープンソースの3D人体モデル「GNM Body」を公開",
-      "description": "Googleは2026年12月21日、人間の骨格や体格、表情などを数値で調整できる3D人体モデル「GNM Body」のプレビュー版を公開しました。オープンソースで公開されており、ゲームやVR、CGアニメーションなどへの応用が期待されます。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-google-gnm-body/",
+      "time": "2026-12-23T08:00:00+00:00",
+      "title": "柚子を効かせたゼロカロリーコーラ「ペプシ ZERO ゆず」はどんな味なのか飲んでみた、柚子ピールエキスの爽快な香りと苦味で冬ならではの味わい",
+      "description": "サントリーから季節限定ゼロカロリーコーラ「ペプシ ZERO ゆず」が登場しています。旬の柚子(ゆず)のスッキリする香りとゼロコーラの爽やかさでリフレッシュできる味わいになっているとのことで、どんな味になっているのか飲んで確かめてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-pepsi-zero-yuzu/",
       "visual": "ai"
     },
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-23T01:23:00+00:00",
-      "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
-      "description": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplexモデル)として開発されており、ユーザーの発話中に相づちを打ったり割り込んで発話したりしながら日本語で自然に会話することが",
-      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+      "time": "2026-12-23T07:24:00+00:00",
+      "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
+      "description": "現地時間の2026年12月21日、アメリカのAI研究企業であるSubquadraticが400万トークンの長大コンテキストウィンドウを備えた低コスト推論モデルの「SubQ Savant 1.5」を発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-subq-savant-1-5/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T06:53:00+00:00",
+      "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
+      "description": "Bionicはオープンウェイトモデルをローカルで実行してエージェントとして活用できるアプリです。新たにBionicのiOSアプリ版が登場しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T06:51:00+00:00",
+      "title": "1枚の画像から3D世界を生成するAI「Martel」が登場、動画ではなく立方体の集まりとして世界を表現",
+      "description": "AMD傘下のAI企業World Labsが、世界を3Dモデルで構築する世界モデル「Martel」を発表しました。1枚の画像から世界を構築できます。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-martel/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T06:46:00+00:00",
+      "title": "【訃報】映画俳優・監督のクリント・イーストウッドさん死去",
+      "description": "1960年代から俳優として活躍し、監督としても1992年の『許されざる者』と2004年の『ミリオンダラー・ベイビー』でアカデミー賞監督賞・作品賞を受賞しているクリント・イーストウッドさんが亡くなりました。96歳でした。広報を担当するスージー・アロンズさんによると、カリフォルニア州カーメルにある自宅牧場で穏やかに息を引き取ったとのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-clint-eastwood-passed-away/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T06:45:00+00:00",
+      "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
+      "description": "AIの進化によってソフトウェアの開発速度が飛躍的に向上しています。AnthropicのAIコーディングツール「Claude Code」の生みの親であるボリス・チェルニー氏は2026年12月21日に公開したブログ記事で、ソフトウェアを開発する速度が開発計画を立てる速度を上回る「ソフトウェアのシンギュラリティ」に突入しつつあるとの見解を示しました。続きを読む..",
+      "url": "https://gigazine.net/news/20261223-software-singularity/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T06:05:00+00:00",
+      "title": "AIハッキングの急増に伴い対応能力の限界に達したサイバーセキュリティ企業が顧客の受け入れを拒否する状況に陥っている",
+      "description": "AIの進化に伴いサイバー攻撃の件数は劇的に増加しており、AIを利用したハッキングが2026年7月から11月にかけて91倍に増加したとも報告されています。あまりにサイバー攻撃に関する報告が相次いだ結果、サイバーセキュリティ企業が顧客の受け入れを拒否しなければいけない状況に陥っていることが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T05:46:00+00:00",
+      "title": "「どの科学者が最先端のAIを使えるかを少数のAI企業だけが決めるのは極めて非科学的で危険」としてMistralが「Mistral Discovery」を発足、科学の進歩を加速するAIのオープンな開発へ",
+      "description": "フランスのAIスタートアップ・Mistralが、オープンなAI開発を掲げた新しい研究チーム「Mistral Discovery」を発足しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-mistral-discovery/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T05:33:00+00:00",
+      "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
+      "description": "Cygamesは12月23日、ゲーム「ウマ娘」のサービスを16日ぶりに再開した。不正アクセスに伴い停止した5タイトルのうち2タイトルが復旧。ITmedia NEWSは各タイトルのAWSへの移行状況を確認している。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T05:30:00+00:00",
+      "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+      "description": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T05:26:44+00:00",
+      "title": "医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性",
+      "description": "漏えいした可能性があるのは、氏名、生年月日、性別、住所、電話番号、メールアドレス、医籍登録番号、パスワードなど。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T05:20:00+00:00",
+      "title": "ドミノ・ピザが「クリスマスにPlayStationへデジタルピザを送ろうかな」と発言してソニーを挑発",
+      "description": "ソニーはPlayStationコンソール向け新作ゲームのディスク生産を2028年1月で終えると宣言しています。このことに一部のゲーマーが反発しているのですが、その流れにドミノ・ピザが乗り、ソニーを挑発しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261223-domino-pizza-mocks-playstation/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T05:16:15+00:00",
+      "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
+      "description": "古いiOSの脆弱性を突いてiPhoneを遠隔操作する不正プログラムにより、金融関連アプリから不正出金が行われるリスクが指摘されている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T02:16:25+00:00",
+      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+      "description": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T01:55:26+00:00",
+      "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
+      "description": "不正アクセスを1回以上受けた企業は7.5社に1社の割合で、大企業では20.1％、産業別で最も高い金融・保険業では21.2％に上ることが、東京商工リサーチの調査で分かった。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
       "visual": "ai"
     },
     {
@@ -69,136 +199,6 @@
       "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
       "description": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
       "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T22:00:00+00:00",
-      "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
-      "description": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると、Metaに対する略式判決の申し立てで主張されています。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T21:00:00+00:00",
-      "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
-      "description": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。続き",
-      "url": "https://gigazine.net/news/20261223-pi-roam/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T13:50:00+00:00",
-      "title": "実写映画版「ゼルダの伝説」の最初のトレーラーがついに公開、新キャストも続々発表＆公開日は2027年4月29日に決定",
-      "description": "任天堂は2023年11月に実写映画版「ゼルダの伝説」の企画開発開始を発表し、2025年3月に公開日を発表し、2026年5月には公開日を前倒しすることを発表しました。そんな実写映画版「ゼルダの伝説」の最初のトレーラーが「映画『ゼルダの伝説』Direct 2026.12.22」で放送されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-zelda-movie-direct/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T13:30:00+00:00",
-      "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
-      "description": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T12:33:00+00:00",
-      "title": "砂糖＋強炭酸で後味まで爽やかな「三ツ矢冬の贅沢スイート」試飲レビュー",
-      "description": "「三ツ矢サイダー」の冬の新商品として、果糖ブドウ糖液糖を使用せず砂糖だけで甘さを設計した「全糖処方」の強炭酸飲料『三ツ矢冬の贅沢スイート』が2026年12月22日(火)から登場したので、買ってきて飲んでみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-mitsuya-winter-sweet/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T12:00:00+00:00",
-      "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
-      "description": "知らないユーザーのGeminiチャットのタイトルを取得する方法を発見したとセキュリティ研究者が報告しました。既にGoogleに報告済みで、修正も済んでいるとのことです。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-gemini-chat-title-leak/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T11:26:14+00:00",
-      "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
-      "description": "メルカリは、米MetaのAIエージェント「Muse」から商品の出品や管理ができるようになったと発表した。AIとの会話を通じて出品内容の下書き作成から実際の出品、価格や商品情報の変更まで行える。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T11:00:00+00:00",
-      "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
-      "description": "AIの評価を手がけるAndon Labsが、AIエージェントに仮想空間で自動販売機事業を1年間経営させ、その経営能力を評価するベンチマーク「Vending-Bench 3」を公開しました。19種類のAIモデルを対象にテストした結果、OpenAIの「GPT-6.3 Astra」が2位の「Claude Fable 5.2」の5倍以上に相当する事業価値を達成しまし",
-      "url": "https://gigazine.net/news/20261222-vending-bench-3/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-22T10:12:00+00:00",
-      "title": "2026年12月22日のヘッドラインニュース",
-      "description": "「AnimeJapan 2027」で発表される「第10回アニメ化してほしいランキング」の投票が本日・12月22日(火)からスタートしました。続きを読む...",
-      "url": "https://gigazine.net/news/20261222-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T10:02:39+00:00",
-      "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
-      "description": "スマートバンクは12月22日、AIエージェント専用プリペイドカードの提供を通じて見えた、AIによる決済の課題を発表した。店側がAIの決済をbotと判定して断るケースや、どのAIが払ったのかを明細で区別できない問題があるという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T08:20:19+00:00",
-      "title": "NTT、次世代暗号への移行を支援 高性能AIでセキュリティーに懸念広がる",
-      "description": "NTTは12月21日、複数の暗号技術を組み合わせて安全性を高める方針を示し、金融向けに提供してきた次世代暗号への移行支援サービスを公共機関や重要インフラ、製造業などにも展開すると発表した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T06:41:02+00:00",
-      "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
-      "description": "26日（協定世界時、日本時間27日午前9時）は失効の最終期限。e-Taxは滑り込みでの更新となる。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T04:36:40+00:00",
-      "title": "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ 安全対策で",
-      "description": "古いiOSをめぐっては、脆弱性を狙った端末乗っ取りが問題になっており、金融関連サービスで更新を促す動きが広がっている。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/",
       "visual": "ai"
     },
     {
