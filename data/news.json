@@ -1,14 +1,164 @@
 {
-  "updatedAt": "2026-12-24T01:44:26.161883+00:00",
+  "updatedAt": "2026-12-24T08:22:18.109656+00:00",
   "articles": [
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "GIGAZINE",
-      "time": "2026-12-24T01:30:00+00:00",
-      "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
-      "description": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
+      "time": "2026-12-24T08:03:00+00:00",
+      "title": "肉4枚挟んで総重量505g・総カロリー1525kcalなバーガーキング特大バーガー「ザ・ワンパウンダー 26/27」試食レビュー",
+      "description": "ビーフパティを4枚挟んだ総重量505g・総カロリー1525kcalのハンバーガー「ザ・ワンパウンダー 26/27」がバーガーキングの期間限定メニューとして2026年12月18日に登場しました。特製タルタルソースと特製スパイシーソースを使った紅白カラーのめでたいバーガー超大型バーガーに仕上がっているとのこと。どれほどのボリュームでどんな味がするのか気になったの",
+      "url": "https://gigazine.net/news/20261224-burgerking-the-one-pounder-26-27/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T07:50:00+00:00",
+      "title": "中国のスパイとみられる人物を機密文書の代わりにYouTubeの4K動画を詰め込んだHDDで追跡",
+      "description": "アメリカの調査報道メディア「The Intercept」が内部告発者との連絡に使用していたメッセージアプリ「Signal」のアカウントが、何者かに乗っ取られていたことが判明しました。独立系報道機関のHewa Networkは2026年12月21日、約5カ月にわたる独自調査の結果を公開し、中国政府と関係のある組織によるスパイ活動だった可能性が高いと報告していま",
+      "url": "https://gigazine.net/news/20261224-chinese-cyber-espionage-operation/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T07:50:00+00:00",
+      "title": "GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた",
+      "description": "GIFアニメの画質を維持しながらファイルサイズを削減できるというGIFエンコーダー「Supergif」が公開されました。既存のGIF規格との互換性を維持したまま圧縮効率を高められるとのことで、実際にSupergifとFFmpegで同じ動画を変換し、ファイルサイズや画質、変換時間を比較してみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-supergif/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T07:30:00+00:00",
+      "title": "TikTokで流行中の「空港理論」とは？",
+      "description": "ショート動画プラットフォームのTikTokでは、フライトの数時間前に空港に到着するのは時間の無駄だという「空港理論(Airport Theory)」が流行しています。しかし、この空港理論の影響でフライトに乗り遅れる人が大量発生しており、空港側が「空港理論を信じず早めに空港に来て」と利用者に訴える事態にまで発展しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-what-is-airport-theory-tiktok/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T06:15:00+00:00",
+      "title": "Claudeの安全対策が正当な仕事まで妨害しているとユーザーから不満が噴出",
+      "description": "Anthropicが開発するAI「Claude」の安全対策によってソフトウェアの開発や情報収集といった正当な作業まで妨げられているとして、ソーシャルニュースサイトのHacker Newsでユーザーから不満が噴出しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-claude-is-stopping-my-everything/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T06:00:00+00:00",
+      "title": "一度覚えたら忘れないといわれる「自転車の乗り方」を意外な方法で一時的に忘れさせることに成功",
+      "description": "自転車の乗り方は言語化できなくても体が覚えているものであり、たとえ自転車に乗るのが数年ぶりであってもすぐに操縦方法を思い出し、スイスイとこぐことができます。そんな自転車の乗り方を意外な方法で忘れさせることに成功したとの研究結果が、科学誌のScientific Reportsで発表されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-people-forget-how-to-ride-bike/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T05:58:00+00:00",
+      "title": "ショウジョウバエの脳と神経回路をヒントに体の各部が光って音を奏でる巨大な電子楽器を自作",
+      "description": "ショウジョウバエの脳や神経回路をヒントに、体の各部位に対応する音を鳴らせる電子楽器をYouTubeチャンネルのStrelkoManiaが製作しました。3Dプリンターで作った巨大なショウジョウバエの模型が演奏に合わせて光り、羽ばたく仕組みになっています。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-fruit-fly-brain-musical-instrument/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T05:43:00+00:00",
+      "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
+      "description": "際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T05:40:13+00:00",
+      "title": "「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
+      "description": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T05:20:00+00:00",
+      "title": "Cloudflareが「顧客データをAIの学習に使わない」と明言した説明を変更し議論を呼ぶ",
+      "description": "ウェブサイトの高速化やセキュリティ対策などのサービスを提供するCloudflareが、AIに関する方針を説明する公式ページから「顧客は自身のデータが大規模言語モデル(LLM)の学習に使われる心配をする必要がない」という趣旨の記述を削除していたことが判明し、ソーシャルニュースサイトのHacker Newsで議論を呼んでいます。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-cloudflare-approach-to-responsible-ai/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T03:47:28+00:00",
+      "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
+      "description": "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T03:05:07+00:00",
+      "title": "競輪の基幹システムに不正アクセス、24日の全レース中止 「競輪公式投票CTC」会員情報流出か",
+      "description": "漏えいした可能性があるのは、「KEIRIN.JP」（「競輪公式投票CTC」会員）の顧客情報で、範囲と影響は調査中。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T03:04:00+00:00",
+      "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+      "description": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T03:00:00+00:00",
+      "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
+      "description": "アンケートに答えるだけ！GIGAZINEからのクリスマスプレゼントが当たるかもしれない大放出企画が始まります。今回のプレゼントは全部で42品目。GIGAZINEでレビューした機器、取材先で手に入れたグッズなどをプレゼントします。「GIGAZINE読者は一体何者なのか？」というリサーチも兼ねているので、「プレゼントはいらないけどアンケートには協力してもイイヨ！",
+      "url": "https://gigazine.net/news/20261224-present-winter-2026/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T02:21:00+00:00",
+      "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
+      "description": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T01:51:08+00:00",
+      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "description": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
       "visual": "ai"
     },
     {
@@ -49,156 +199,6 @@
       "title": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
       "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T22:43:19+00:00",
-      "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
-      "description": "KFCアプリでの注文、ネット予約、クリスマス予約の店頭受け取りには影響はない。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T22:26:15+00:00",
-      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
-      "description": "漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する情報（購入履歴）、IPアドレスなど。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T22:18:36+00:00",
-      "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
-      "description": "SpaceXは、10月にウクライナで実施した衛星通信「Starlink」の利用制限について、契約外のドローン軍事利用を防ぐ措置だったと認めた。時速80マイル超の通信を制限したが、後にウクライナ支配地域では解除。数週間以内に米政府運用の「SDN」が全面稼働し、暫定措置を解消する見通しと説明した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T22:00:00+00:00",
-      "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
-      "description": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。続きを読む...",
-      "url": "https://gigazine.net/news/20261224-calculate-ai-cost/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T14:00:00+00:00",
-      "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
-      "description": "開発したツールやAIに作業手順を伝えるSkillをAIコーディングエージェントに正しく使わせるには、実行時の挙動を確認し続ける作業が欠かせません。そこでローカルの仮想環境Dockerと手元のエージェントを組み合わせ、コマンドラインからアカウント不要でテスト・分析・再テストのループを回せるオープンソースCLIが「Gauge」です。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-gauge/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T13:00:00+00:00",
-      "title": "人間の脳はロボット製の「第3の親指」にほぼ瞬時に適応できることが判明",
-      "description": "人間の手に6本目の指として装着するロボット製の「第3の親指」を用いた実験で、人間の脳は人工的に追加された指から伝わる感覚をほぼ瞬時に理解できることがイギリスのケンブリッジ大学などの研究チームによって明らかになりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T12:00:00+00:00",
-      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-      "description": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。続きを読む.",
-      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T11:00:00+00:00",
-      "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
-      "description": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T10:50:00+00:00",
-      "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
-      "description": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T10:38:00+00:00",
-      "title": "2026年12月23日のヘッドラインニュース",
-      "description": "2027年2月13日(土)・14日(日)に幕張メッセで2日間開催される「ワンダーフェスティバル 2027[冬]」のステージプログラムが発表されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T10:00:00+00:00",
-      "title": "Steamガード用ワンタイムパスワードをBitwardenなどのパスワードマネージャーで生成できるようにする方法",
-      "description": "PCゲーム配信プラットフォームのSteamでは、アカウントを保護するための認証機能「Steamガード」が提供されています。Steamガードが発行する認証コードは一般的なTOTP(時刻ベースのワンタイムパスワード)とは形式が異なりますが、オープンソースのツール「steamguard-cli」を使えば、対応するパスワードマネージャーや認証アプリに認証データを登録",
-      "url": "https://gigazine.net/news/20261223-steam-guard-code/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T09:18:00+00:00",
-      "title": "小型高速AIモデル「LFM3」をさらに高速化する投機的デコーディング用ドラフトモデル「LFM3-DFlash2」が登場、スマホで200tok/s超えを実現",
-      "description": "Liquid AIがLFM3シリーズを投機的デコーディングで高速化するためのドラフトモデル「LFM3-DFlash2」を公開しました。Galaxy S26 UltraでLFM3-1.7BやLFM3-VL-2Bの4ビット量子化版を実行して毎秒200トークン超えのデコード速度を実現しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-lfm3-dflash2/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T05:33:00+00:00",
-      "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
-      "description": "Cygamesは12月23日、ゲーム「ウマ娘」のサービスを16日ぶりに再開した。不正アクセスに伴い停止した5タイトルのうち2タイトルが復旧。ITmedia NEWSは各タイトルのAWSへの移行状況を確認している。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T05:26:44+00:00",
-      "title": "医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性",
-      "description": "漏えいした可能性があるのは、氏名、生年月日、性別、住所、電話番号、メールアドレス、医籍登録番号、パスワードなど。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T05:16:15+00:00",
-      "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
-      "description": "古いiOSの脆弱性を突いてiPhoneを遠隔操作する不正プログラムにより、金融関連アプリから不正出金が行われるリスクが指摘されている。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
       "visual": "ai"
     },
     {
