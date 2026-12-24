@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-23T21:26:59.204277+00:00",
+  "updatedAt": "2026-12-24T01:44:26.161883+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-24T01:30:00+00:00",
+      "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
+      "description": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-24T00:23:21+00:00",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "description": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T23:49:52+00:00",
+      "title": "「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中",
+      "description": "お名前.com レンタルサーバーでは12日にも不正アクセスが発生し、20日に全面再開したばかりだった。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T23:00:00+00:00",
+      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+      "description": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T23:00:00+00:00",
+      "title": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T22:43:19+00:00",
+      "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+      "description": "KFCアプリでの注文、ネット予約、クリスマス予約の店頭受け取りには影響はない。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T22:26:15+00:00",
+      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
+      "description": "漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する情報（購入履歴）、IPアドレスなど。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-23T22:18:36+00:00",
+      "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+      "description": "SpaceXは、10月にウクライナで実施した衛星通信「Starlink」の利用制限について、契約外のドローン軍事利用を防ぐ措置だったと認めた。時速80マイル超の通信を制限したが、後にウクライナ支配地域では解除。数週間以内に米政府運用の「SDN」が全面稼働し、暫定措置を解消する見通しと説明した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-23T22:00:00+00:00",
+      "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
+      "description": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。続きを読む...",
+      "url": "https://gigazine.net/news/20261224-calculate-ai-cost/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -84,26 +174,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T08:00:00+00:00",
-      "title": "柚子を効かせたゼロカロリーコーラ「ペプシ ZERO ゆず」はどんな味なのか飲んでみた、柚子ピールエキスの爽快な香りと苦味で冬ならではの味わい",
-      "description": "サントリーから季節限定ゼロカロリーコーラ「ペプシ ZERO ゆず」が登場しています。旬の柚子(ゆず)のスッキリする香りとゼロコーラの爽やかさでリフレッシュできる味わいになっているとのことで、どんな味になっているのか飲んで確かめてみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-pepsi-zero-yuzu/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-23T07:24:00+00:00",
-      "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
-      "description": "現地時間の2026年12月21日、アメリカのAI研究企業であるSubquadraticが400万トークンの長大コンテキストウィンドウを備えた低コスト推論モデルの「SubQ Savant 1.5」を発表しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261223-subq-savant-1-5/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-23T05:33:00+00:00",
       "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
@@ -129,76 +199,6 @@
       "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
       "description": "古いiOSの脆弱性を突いてiPhoneを遠隔操作する不正プログラムにより、金融関連アプリから不正出金が行われるリスクが指摘されている。",
       "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T02:16:25+00:00",
-      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
-      "description": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-23T01:55:26+00:00",
-      "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
-      "description": "不正アクセスを1回以上受けた企業は7.5社に1社の割合で、大企業では20.1％、産業別で最も高い金融・保険業では21.2％に上ることが、東京商工リサーチの調査で分かった。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T23:42:04+00:00",
-      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
-      "description": "第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T23:39:45+00:00",
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-      "description": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T23:00:00+00:00",
-      "title": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
-      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T22:58:03+00:00",
-      "title": "NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される",
-      "description": "1937件のアカウントでパスワードが不正に再設定され、これに伴い1871件のNHK ONEアカウントからメールアドレスなどの個人情報が流出したという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-22T22:01:37+00:00",
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
-      "description": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
       "visual": "ai"
     },
     {
