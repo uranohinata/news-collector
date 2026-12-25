@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-25T08:39:00.954725+00:00",
+  "updatedAt": "2026-12-25T16:16:43.233898+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T15:00:00+00:00",
+      "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+      "description": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1",
+      "url": "https://gigazine.net/news/20261226-batteryhub/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T14:00:00+00:00",
+      "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
+      "description": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツール",
+      "url": "https://gigazine.net/news/20261225-disc-image-studio/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T13:30:00+00:00",
+      "title": "ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー",
+      "description": "「ASUS ExpertBook Ultra(B9406CAA)」は14型の有機ELディスプレイを備えた重さ約1.1kgのビジネス向けノートPCです。Intelの「Core Ultra X7 358H」と64GBのメモリを搭載したモデルを借りることができたので、外観をチェックしたり各種ベンチマークを実行したりしてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T13:00:00+00:00",
+      "title": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場",
+      "description": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261225-live-commentator-kids-table-hockey/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T12:00:00+00:00",
+      "title": "Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか",
+      "description": "FacebookやInstagramには詐欺の広告が見られ、中には著名人になりすました悪質なものも流通しています。ただ、実業家の前澤友作氏などが訴訟を起こしているものの、「詐欺広告の流通を許した」という点でMetaが法律に違反したと認められた例はほとんどありません。詐欺広告訴訟でMetaに勝てる見込みはあるのか、訴訟が棄却されず継続した事例を専門家が取り上げ",
+      "url": "https://gigazine.net/news/20261225-meta-lawsuit-problem/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T11:35:00+00:00",
+      "title": "寝る直前のコップ1杯の水で翌朝の気分が改善、ただし夜中のトイレは約3倍に",
+      "description": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261225-plain-water-before-bedtime/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T11:00:00+00:00",
+      "title": "名所や穴場に関するWikipediaを収集可能なカードに変換して実際にその場所へ歩いて行くことで開封できるウォーキングゲーム「Wikimile」",
+      "description": "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知らなかったちょっとした穴場や歴史的な建造物などに出会えるゲームと",
+      "url": "https://gigazine.net/news/20261225-wikimile/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T10:05:00+00:00",
+      "title": "2026年12月25日のヘッドラインニュース",
+      "description": "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10億ドル(約1600億円)を突破しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261225-headline/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T10:00:00+00:00",
+      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+      "description": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognition",
+      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T09:35:00+00:00",
+      "title": "カップラーメンにリッチな海の幸をプラスしたエースコックの「お取り寄せNIPPON北海道産花咲ガニだし醤油ラーメン＆三重県産伊勢海老だし味噌ラーメン＆青森大間産まぐろだし塩ラーメン」試食レビュー",
+      "description": "日本各地の味わいをカップ麺で楽しめるエースコックの「お取り寄せNIPPON」シリーズ第8弾として、新年を彩る縁起物の海の幸を使用した「北海道産花咲ガニだし醤油ラーメン」「三重県産伊勢海老だし味噌ラーメン」「青森大間産まぐろだし塩ラーメン」が2027年1月4日に発売されます。発売に先駆けて編集部に送られてきたので、一足早く3種類とも味わってみました。続きを読む",
+      "url": "https://gigazine.net/news/20261225-acecook-otoriyose-nippon-8/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-25T09:00:00+00:00",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+      "description": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -19,56 +129,6 @@
       "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も",
       "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T06:30:00+00:00",
-      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
-      "description": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T06:20:00+00:00",
-      "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
-      "description": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手",
-      "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T06:00:00+00:00",
-      "title": "妊娠検査薬に使われる160✕80ピクセルという極小液晶パネルで『GTA6』をプレイすることに成功",
-      "description": "世界的な人気を誇るオープンワールドゲームシリーズの最新作『グランド・セフト・オートVI(GTA6)』は、記事作成時点ではPlayStation 5とXbox Series X|Sでのみプレイ可能で、PC版の発売は発表されていません。YouTuberのMorph氏がそんな『GTA6』を、デジタル妊娠検査薬に搭載したわずか160×80ピクセルのディスプレイでプレ",
-      "url": "https://gigazine.net/news/20261225-gta6-on-pregnancy-test/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T05:59:00+00:00",
-      "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
-      "description": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T05:10:00+00:00",
-      "title": "毎年冬になると「冬眠」のような状態になってしまう女性",
-      "description": "冬眠とは通常は体温を一定に保っている哺乳類や鳥類が、寒くエサが少ない冬季になると代謝を下げて体温を低下させ、活動停止状態になって冬を越す生態のことです。人間は冬眠ができないとされていますが、オランダに住んでいたある女性は毎年冬になると体温が低下し、まるで冬眠のような状態になっていたとのことです。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-woman-entered-hibernation-every-winter/",
       "visual": "ai"
     },
     {
@@ -94,16 +154,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T04:19:00+00:00",
-      "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
-      "description": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-25T04:15:28+00:00",
       "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
@@ -114,51 +164,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T04:15:00+00:00",
-      "title": "サンタクロースの「いい子」「悪い子」リストに潜む3つの統計的な誤りとは？",
-      "description": "クリスマスソング「サンタが街にやってくる」の英語版には、サンタが「いい子」と「悪い子」のリストを作り2度チェックするというくだりがあります。オックスフォード大学のジョナサン・ベッドフォード氏らは、サンタによる「いい子／悪い子リスト」の作成・見直し・翌年の更新という3段階で起きる統計的な誤りを医学誌「The BMJ」のクリスマス特別号で解説しました。続きを読む",
-      "url": "https://gigazine.net/news/20261225-santa-naughty-nice-list/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-25T03:49:11+00:00",
       "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
       "description": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T03:49:00+00:00",
-      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-      "description": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T03:31:00+00:00",
-      "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
-      "description": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-pangram-4-2/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T03:25:00+00:00",
-      "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
-      "description": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-eim-1-runaway/",
       "visual": "ai"
     },
     {
@@ -189,16 +199,6 @@
       "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
       "description": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T01:29:51+00:00",
-      "title": "「GMOイエラエ」上場承認 「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
-      "description": "GMOグループ各社への不正アクセスによるサービス停止や情報漏えいなどが相次ぐ中、荒波の上場となりそうだ。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
       "visual": "ai"
     },
     {
