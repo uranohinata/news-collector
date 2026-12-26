@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-26T08:14:11.714656+00:00",
+  "updatedAt": "2026-12-26T15:04:35.853977+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-26T15:00:00+00:00",
+      "title": "ついに始まったGIGAZINE冬のプレゼント企画への応募ドシドシお待ちしています！2026年度11月分のGIGAZINEのアクセス解析結果はこんな感じ",
+      "description": "お知らせその1、年末恒例のGIGAZINE冬のプレゼント企画が2026年12月24日に始まりました。今回のプレゼントは全部で42品目。GIGAZINEでレビューした機器、取材先で手に入れたグッズなどをプレゼントします。応募はアンケートに答えるだけでOK。「GIGAZINE読者は一体何者なのか？」というリサーチも兼ねているので、「プレゼントはいらないけどアンケ",
+      "url": "https://gigazine.net/news/20261227-access/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-26T09:00:00+00:00",
+      "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
+      "description": "AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAPIのないウェブサイトを自然言語の指示をもとに解析し、毎回同じ手順で安定して動くAIエージェント向けのMCPサーバーへ自動",
+      "url": "https://gigazine.net/news/20261226-pomerado/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -99,26 +119,6 @@
       "title": "ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー",
       "description": "「ASUS ExpertBook Ultra(B9406CAA)」は14型の有機ELディスプレイを備えた重さ約1.1kgのビジネス向けノートPCです。Intelの「Core Ultra X7 358H」と64GBのメモリを搭載したモデルを借りることができたので、外観をチェックしたり各種ベンチマークを実行したりしてみました。続きを読む...",
       "url": "https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T13:00:00+00:00",
-      "title": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場",
-      "description": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-live-commentator-kids-table-hockey/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T12:00:00+00:00",
-      "title": "Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか",
-      "description": "FacebookやInstagramには詐欺の広告が見られ、中には著名人になりすました悪質なものも流通しています。ただ、実業家の前澤友作氏などが訴訟を起こしているものの、「詐欺広告の流通を許した」という点でMetaが法律に違反したと認められた例はほとんどありません。詐欺広告訴訟でMetaに勝てる見込みはあるのか、訴訟が棄却されず継続した事例を専門家が取り上げ",
-      "url": "https://gigazine.net/news/20261225-meta-lawsuit-problem/",
       "visual": "ai"
     },
     {
