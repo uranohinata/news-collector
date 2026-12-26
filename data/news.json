@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-25T21:26:35.827893+00:00",
+  "updatedAt": "2026-12-26T01:30:59.391822+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-26T01:00:00+00:00",
+      "title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
+      "description": "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です。ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク",
+      "url": "https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-26T00:30:00+00:00",
+      "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-26T00:00:00+00:00",
+      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "description": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。続きを読む...",
+      "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-25T23:00:00+00:00",
+      "title": "なぜクリスマスソングは頭から離れなくなるのか",
+      "description": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解",
+      "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -69,36 +109,6 @@
       "title": "名所や穴場に関するWikipediaを収集可能なカードに変換して実際にその場所へ歩いて行くことで開封できるウォーキングゲーム「Wikimile」",
       "description": "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知らなかったちょっとした穴場や歴史的な建造物などに出会えるゲームと",
       "url": "https://gigazine.net/news/20261225-wikimile/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T10:05:00+00:00",
-      "title": "2026年12月25日のヘッドラインニュース",
-      "description": "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10億ドル(約1600億円)を突破しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T10:00:00+00:00",
-      "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
-      "description": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognition",
-      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T09:35:00+00:00",
-      "title": "カップラーメンにリッチな海の幸をプラスしたエースコックの「お取り寄せNIPPON北海道産花咲ガニだし醤油ラーメン＆三重県産伊勢海老だし味噌ラーメン＆青森大間産まぐろだし塩ラーメン」試食レビュー",
-      "description": "日本各地の味わいをカップ麺で楽しめるエースコックの「お取り寄せNIPPON」シリーズ第8弾として、新年を彩る縁起物の海の幸を使用した「北海道産花咲ガニだし醤油ラーメン」「三重県産伊勢海老だし味噌ラーメン」「青森大間産まぐろだし塩ラーメン」が2027年1月4日に発売されます。発売に先駆けて編集部に送られてきたので、一足早く3種類とも味わってみました。続きを読む",
-      "url": "https://gigazine.net/news/20261225-acecook-otoriyose-nippon-8/",
       "visual": "ai"
     },
     {
@@ -189,16 +199,6 @@
       "title": "老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表",
       "description": "「設備の老朽化と、今後も安定的にサービスを提供し続けることが困難なため」",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T01:38:45+00:00",
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "description": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
       "visual": "ai"
     },
     {
