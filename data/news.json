@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-26T19:33:45.855365+00:00",
+  "updatedAt": "2026-12-26T23:25:02.490219+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-26T23:00:00+00:00",
+      "title": "子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？",
+      "description": "謎に包まれたサンタクロース、その姿を偶然見かけてしまった子どもは他の子どもにサンタクロースの情報を伝えてしまうかもしれず、あるいは何も知らない子どもが他の子どもからサンタクロースについて教えられることがあるかもしれません。こうした状況に親がどう対応すればいいのかについて、幼児教育の専門家がアドバイスしています。続きを読む...",
+      "url": "https://gigazine.net/news/20261227-santa-claus-truth/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -109,16 +119,6 @@
       "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
       "description": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツール",
       "url": "https://gigazine.net/news/20261225-disc-image-studio/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T13:30:00+00:00",
-      "title": "ASUSのメモリ64GB搭載14型ビジネス向けノートPC「ASUS ExpertBook Ultra(B9406CAA)」レビュー",
-      "description": "「ASUS ExpertBook Ultra(B9406CAA)」は14型の有機ELディスプレイを備えた重さ約1.1kgのビジネス向けノートPCです。Intelの「Core Ultra X7 358H」と64GBのメモリを搭載したモデルを借りることができたので、外観をチェックしたり各種ベンチマークを実行したりしてみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261225-asus-expertbook-ultra-b9406/",
       "visual": "ai"
     },
     {
