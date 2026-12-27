@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-26T23:25:02.490219+00:00",
+  "updatedAt": "2026-12-27T02:43:44.739988+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T01:00:00+00:00",
+      "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+      "description": "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです。GIGAZINE冬のプレゼント大放出企画の景品として提供してもらったので、実際に使って効果を確かめてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T00:30:00+00:00",
+      "title": "AIに丸投げ……で失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
+      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T00:00:00+00:00",
+      "title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
+      "description": "年末の忙しい時間の息抜きにも年始の落ち着いた時間のお供にもなる電子書籍の半額セールを開催しました。2026年を通して特に注文が多かった作品ランキングをAmazon・Apple Books・Google Playブックスのストアごとに公開し、それぞれの作品を各ストアで年末年始期間中だけ50％オフにしています。ぜひこの機会にチェックお願いします。続きを読む...",
+      "url": "https://gigazine.net/news/20261227-ebook-year-end-sale/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -104,26 +134,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T15:00:00+00:00",
-      "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
-      "description": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1",
-      "url": "https://gigazine.net/news/20261226-batteryhub/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T14:00:00+00:00",
-      "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
-      "description": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツール",
-      "url": "https://gigazine.net/news/20261225-disc-image-studio/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-25T09:00:00+00:00",
       "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
@@ -189,16 +199,6 @@
       "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
       "description": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T02:56:02+00:00",
-      "title": "「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可",
-      "description": "iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
       "visual": "ai"
     },
     {
