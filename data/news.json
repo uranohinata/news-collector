@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-27T02:43:44.739988+00:00",
+  "updatedAt": "2026-12-27T09:52:02.075419+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T09:00:00+00:00",
+      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+      "description": "AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツールをつなぐ共通規格MCPのサーバーを自動生成す",
+      "url": "https://gigazine.net/news/20261227-cli-printing-press/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T06:00:00+00:00",
+      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+      "description": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳格",
+      "url": "https://gigazine.net/news/20261227-sculta/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T04:00:00+00:00",
+      "title": "インフルエンサーに冬の時代が到来、提携件数が2倍になっても収入は半分になるというケースも",
+      "description": "InstagramやTikTokの流行で広く知られるようになったインフルエンサーという職業に、冬の時代が到来していると報じられました。続きを読む...",
+      "url": "https://gigazine.net/news/20261227-tough-time-influencers/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T03:00:00+00:00",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AI",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T03:00:00+00:00",
+      "title": "気が合わない家族や親戚との集まりで「うまく会話するコツ」を専門家が解説",
+      "description": "年末年始や長期休暇には実家に戻って久しぶりに家族や親戚と顔を合わせるものの、さまざまな点で意見が異なる親族とうまく会話できるのか不安に思っている人もいるはず。カナダのカールトン大学で心理学部特別教授を務めるジョアンナ・ポッツーロ氏が、休暇中にうまく会話するためのヒントを解説しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261227-holiday-togethers-family-talk/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -84,51 +134,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-26T03:00:00+00:00",
-      "title": "1人で過ごす休暇を楽しむための5つのヒント",
-      "description": "世間では年末年始や長期休暇に誰かと旅行したり遊んだりするのが一般的ですが、中には特に予定もなく孤独に過ごす人もいます。そんな1人で過ごす休暇を楽しむための「5つのヒント」について、カナダ・カールトン大学の発達心理学博士課程に在籍するアンナ・ストーン氏が解説しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261226-alone-holidays-5-ways-enjoy/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-26T01:00:00+00:00",
-      "title": "PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ",
-      "description": "人気オンラインゲームのファイナルファンタジーXIVは数年ごとに大型パッチをリリースしており、2027年2月13日には「ファイナルファンタジーXIV: 白銀のワンダラー」がリリースされる予定です。ゲーム本編のリリースに先駆けて、自分のPCでどれだけ快適にプレイできるか確かめられるベンチマークソフト「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク",
-      "url": "https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-26T00:30:00+00:00",
       "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
       "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-26T00:00:00+00:00",
-      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
-      "description": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。続きを読む...",
-      "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-25T23:00:00+00:00",
-      "title": "なぜクリスマスソングは頭から離れなくなるのか",
-      "description": "「Santa Claus Is Coming to Town♪」と歌う曲や、「ジングルベル♪」と歌う曲など、冬になると決まってあちこちから「クリスマスソング」が聞こえてきます。冬の訪れを感じさせて気分が高揚するかもしれませんが、聞きすぎるとしばしばメロディーが頭から離れなくなってしまうことも。こうした曲が耳に残ってしまう理由と、頭から追い出す方法を専門家が解",
-      "url": "https://gigazine.net/news/20261226-holiday-song-stuck-heads/",
       "visual": "ai"
     },
     {
@@ -189,16 +199,6 @@
       "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
       "description": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T03:49:11+00:00",
-      "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
-      "description": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
       "visual": "ai"
     },
     {
