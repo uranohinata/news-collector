@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-28T08:45:18.412494+00:00",
+  "updatedAt": "2026-12-28T19:48:10.504429+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T14:00:00+00:00",
+      "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+      "description": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキル",
+      "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T12:15:00+00:00",
+      "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+      "description": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-amazon-instinct/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T12:00:00+00:00",
+      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+      "description": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T11:00:00+00:00",
+      "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+      "description": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-canva-ai-report/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T10:40:00+00:00",
+      "title": "川崎重工の橋本社長が汎用ロボットは特化型ハードウェアに及ばず人型ロボット開発競争を「ほぼ無意味」と指摘",
+      "description": "産業用ロボットを手がける川崎重工業の橋本康彦社長が経済誌・Finaicial Timesに対し、人型(ヒューマノイド)ロボットが過大評価されていて工場での量産タスクへの導入はほぼ無意味だという見解を示したことがわかりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-kawasaki-ceo-humanoids/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T10:04:15+00:00",
+      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
+      "description": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T10:04:00+00:00",
+      "title": "2026年12月28日のヘッドラインニュース",
+      "description": "アニメ『ゴールデンカムイ』のシリーズ完結編となる劇場先行版『暴走列車編』の2027年3月26日(金)公開決定を記念して、YouTubeでTVアニメ第1期実況動画の無料配信が決定しました。コメントやリアクションを担当するのは北海道とも縁があるコンビ・錦鯉で、第8話から第11話にはゲストとしてなだぎ武さんも参加しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-headline/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T10:00:00+00:00",
+      "title": "ローマ教皇レオ14世がクリスマスにAIリスクを警告、「人間の生命を経済的利益や権力追求に従属させる傾向」を批判",
+      "description": "ローマ教皇のレオ14世が2026年12月25日、バチカン市国のサン・ピエトロ大聖堂で信者に向けたメッセージを発しました。この中でレオ14世はガザやウクライナ、スーダンの戦争を非難するとともに、AIのリスクについても警鐘を鳴らしています。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T08:45:00+00:00",
+      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査",
+      "description": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -34,56 +124,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T07:35:00+00:00",
-      "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
-      "description": "無料のオープンソースソフト「TailRemote」はWindows版のインストーラーのファイルサイズがわずか約0.5MBながら、WebRTCを利用した最大120fpsの映像配信に対応したツールで、スマートフォンやタブレットのウェブブラウザからPCを遠隔操作できます。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T07:30:00+00:00",
-      "title": "血液検査で分かる「生物学的年齢」は採血する時間帯だけで7歳以上も変わることが判明",
-      "description": "体の老化の度合いを示す「生物学的年齢」は血液中のDNAや遺伝子の働きなどから推定することができます。アメリカのライス大学の研究チームが血液を用いた生物学的年齢の測定方法について調査した結果、同じ人でも採血する時間帯によって1日のうちに測定結果が7歳以上も変動する場合があることが明らかになりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-biological-age-change/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T07:25:00+00:00",
-      "title": "北朝鮮の仮想通貨窃盗計画「FaceStealer」の恐るべき実態が明らかに、ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す",
-      "description": "北朝鮮のハッカー集団が被害者を巧妙にビデオ通話へ誘い込んで詐欺を働く「FaceStealer」という手法を用いていることが分かりました。この手法で少なくとも900人が被害を受け、4億ドル(約650億円)の被害が発生していることが明らかになっています。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-facestealer/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T06:29:00+00:00",
-      "title": "AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減",
-      "description": "AIエージェントでの自動操作を前提としたOS「t3os」が登場しました。開発者はコーディングエージェント「T3 Code」の開発で知られるTheo氏です。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-t3os-ai-agent-os/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T06:00:00+00:00",
-      "title": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
-      "description": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました",
-      "url": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-28T05:06:29+00:00",
       "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
@@ -99,26 +139,6 @@
       "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
       "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AI",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T04:50:00+00:00",
-      "title": "Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響",
-      "description": "Googleのセキュリティ研究チームが、Linuxで定期的なタスクの実行に用いられるツール「Anacron」に約1年前からバックドアが仕込まれていたことを明らかにしました。バックドアはバグ修正を装って追加されたもので、DebianやUbuntu、Kali Linuxの一部のバージョンに影響が及んでいます。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-year-old-backdoor-anacron/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T04:40:00+00:00",
-      "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
-      "description": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公",
-      "url": "https://gigazine.net/news/20261228-arc-agi-3/",
       "visual": "ai"
     },
     {
@@ -179,26 +199,6 @@
       "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
       "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-27T22:58:56+00:00",
-      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "description": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-27T22:30:00+00:00",
-      "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
-      "description": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
       "visual": "ai"
     },
     {
