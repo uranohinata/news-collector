@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-27T21:15:24.168041+00:00",
+  "updatedAt": "2026-12-28T01:28:50.457269+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T00:35:10+00:00",
+      "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+      "description": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T00:00:00+00:00",
+      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+      "description": "ホテルやカフェの公衆Wi-FiにノートPCをつないで仕事をするときには通信の安全性が気になりますが、そんな時に役立つのが通信を暗号化できるVPNです。以前iPhoneとAndroidで使ってみた「AdGuard VPN」はWindowsやMacでも使用できるということで、今回はWindows版とMac版の使い方と広告をブロックするための設定をまとめました。続",
+      "url": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T23:29:47+00:00",
+      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+      "description": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T23:00:00+00:00",
+      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T22:58:56+00:00",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "description": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T22:30:00+00:00",
+      "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+      "description": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-27T22:20:00+00:00",
+      "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
+      "description": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-27T22:00:00+00:00",
+      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+      "description": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察して",
+      "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -104,26 +184,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-26T23:00:00+00:00",
-      "title": "子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？",
-      "description": "謎に包まれたサンタクロース、その姿を偶然見かけてしまった子どもは他の子どもにサンタクロースの情報を伝えてしまうかもしれず、あるいは何も知らない子どもが他の子どもからサンタクロースについて教えられることがあるかもしれません。こうした状況に親がどう対応すればいいのかについて、幼児教育の専門家がアドバイスしています。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-santa-claus-truth/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-26T15:00:00+00:00",
-      "title": "ついに始まったGIGAZINE冬のプレゼント企画への応募ドシドシお待ちしています！2026年度11月分のGIGAZINEのアクセス解析結果はこんな感じ",
-      "description": "お知らせその1、年末恒例のGIGAZINE冬のプレゼント企画が2026年12月24日に始まりました。今回のプレゼントは全部で42品目。GIGAZINEでレビューした機器、取材先で手に入れたグッズなどをプレゼントします。応募はアンケートに答えるだけでOK。「GIGAZINE読者は一体何者なのか？」というリサーチも兼ねているので、「プレゼントはいらないけどアンケ",
-      "url": "https://gigazine.net/news/20261227-access/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-26T07:22:44+00:00",
       "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
@@ -139,66 +199,6 @@
       "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
       "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T09:00:00+00:00",
-      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
-      "description": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T07:24:00+00:00",
-      "title": "千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化",
-      "description": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T06:35:00+00:00",
-      "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も",
-      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T05:07:07+00:00",
-      "title": "刑事手続きデジタル化の新システム 弁護士の利用開始を延期 最高裁が追加でサイバー対策",
-      "description": "最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T04:30:37+00:00",
-      "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
-      "description": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ番組『攻撃者の目』で、日本ハッカー協会代表理事の杉浦隆幸氏が語った。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-25T04:15:28+00:00",
-      "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
-      "description": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
       "visual": "ai"
     },
     {
