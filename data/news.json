@@ -1,6 +1,146 @@
 {
-  "updatedAt": "2026-12-28T01:28:50.457269+00:00",
+  "updatedAt": "2026-12-28T08:45:18.412494+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T08:38:00+00:00",
+      "title": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
+      "description": "中国は人型ロボットの技術開発で先陣を切っており、人型ロボットの運動会を開催するなどして世界中の投資家の関心を引こうとしています。ところが、実世界で役に立つようなロボットはまだ数が少なく、乱立した企業の一部が倒産の危機に立たされていることが分かりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-china-humanoid-robot-bubble/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T08:21:00+00:00",
+      "title": "ガッツリ系だがわかめ風味が上回るエースコックの「タテロング わかめ番長 にんにくしょうゆ味ラーメン」試食レビュー",
+      "description": "エースコックの「わかめラーメン」シリーズの新商品「タテロング わかめ番長 にんにくしょうゆ味ラーメン」が2026年12月21日から登場したので食べてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-acecook-wakame-bancho/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T07:53:46+00:00",
+      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
+      "description": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T07:35:00+00:00",
+      "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
+      "description": "無料のオープンソースソフト「TailRemote」はWindows版のインストーラーのファイルサイズがわずか約0.5MBながら、WebRTCを利用した最大120fpsの映像配信に対応したツールで、スマートフォンやタブレットのウェブブラウザからPCを遠隔操作できます。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T07:30:00+00:00",
+      "title": "血液検査で分かる「生物学的年齢」は採血する時間帯だけで7歳以上も変わることが判明",
+      "description": "体の老化の度合いを示す「生物学的年齢」は血液中のDNAや遺伝子の働きなどから推定することができます。アメリカのライス大学の研究チームが血液を用いた生物学的年齢の測定方法について調査した結果、同じ人でも採血する時間帯によって1日のうちに測定結果が7歳以上も変動する場合があることが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-biological-age-change/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T07:25:00+00:00",
+      "title": "北朝鮮の仮想通貨窃盗計画「FaceStealer」の恐るべき実態が明らかに、ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す",
+      "description": "北朝鮮のハッカー集団が被害者を巧妙にビデオ通話へ誘い込んで詐欺を働く「FaceStealer」という手法を用いていることが分かりました。この手法で少なくとも900人が被害を受け、4億ドル(約650億円)の被害が発生していることが明らかになっています。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-facestealer/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T06:29:00+00:00",
+      "title": "AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減",
+      "description": "AIエージェントでの自動操作を前提としたOS「t3os」が登場しました。開発者はコーディングエージェント「T3 Code」の開発で知られるTheo氏です。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-t3os-ai-agent-os/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T06:00:00+00:00",
+      "title": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
+      "description": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました",
+      "url": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T05:06:29+00:00",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+      "description": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T05:05:51+00:00",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AI",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T04:50:00+00:00",
+      "title": "Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響",
+      "description": "Googleのセキュリティ研究チームが、Linuxで定期的なタスクの実行に用いられるツール「Anacron」に約1年前からバックドアが仕込まれていたことを明らかにしました。バックドアはバグ修正を装って追加されたもので、DebianやUbuntu、Kali Linuxの一部のバージョンに影響が及んでいます。続きを読む...",
+      "url": "https://gigazine.net/news/20261228-year-old-backdoor-anacron/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T04:40:00+00:00",
+      "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
+      "description": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公",
+      "url": "https://gigazine.net/news/20261228-arc-agi-3/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T04:31:46+00:00",
+      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
+      "description": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-28T02:22:32+00:00",
+      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+      "description": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -59,146 +199,6 @@
       "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
       "description": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-27T22:20:00+00:00",
-      "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
-      "description": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T22:00:00+00:00",
-      "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
-      "description": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察して",
-      "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T13:10:00+00:00",
-      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
-      "description": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T12:31:00+00:00",
-      "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
-      "description": "韓国の半導体大手・SKハイニックスが32Gbit DRAMを8枚積層した32GB容量の高帯域幅メモリ(HBM)「HBM4E」の開発を完了して量産を開始したと発表しました。当初は12層製品の市場投入を目指していましたが、需要集中のため8層製品の量産スケジュールを前倒しした形です。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T09:00:00+00:00",
-      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
-      "description": "AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツールをつなぐ共通規格MCPのサーバーを自動生成す",
-      "url": "https://gigazine.net/news/20261227-cli-printing-press/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T06:00:00+00:00",
-      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
-      "description": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳格",
-      "url": "https://gigazine.net/news/20261227-sculta/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T04:00:00+00:00",
-      "title": "インフルエンサーに冬の時代が到来、提携件数が2倍になっても収入は半分になるというケースも",
-      "description": "InstagramやTikTokの流行で広く知られるようになったインフルエンサーという職業に、冬の時代が到来していると報じられました。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-tough-time-influencers/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-27T03:00:00+00:00",
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AI",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T03:00:00+00:00",
-      "title": "気が合わない家族や親戚との集まりで「うまく会話するコツ」を専門家が解説",
-      "description": "年末年始や長期休暇には実家に戻って久しぶりに家族や親戚と顔を合わせるものの、さまざまな点で意見が異なる親族とうまく会話できるのか不安に思っている人もいるはず。カナダのカールトン大学で心理学部特別教授を務めるジョアンナ・ポッツーロ氏が、休暇中にうまく会話するためのヒントを解説しています。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-holiday-togethers-family-talk/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T01:00:00+00:00",
-      "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
-      "description": "「幸せなくもらないメガネふき」はメガネを拭くだけでくもり止め効果を付与できる便利グッズです。GIGAZINE冬のプレゼント大放出企画の景品として提供してもらったので、実際に使って効果を確かめてみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-27T00:30:00+00:00",
-      "title": "AIに丸投げ……で失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
-      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-27T00:00:00+00:00",
-      "title": "【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】",
-      "description": "年末の忙しい時間の息抜きにも年始の落ち着いた時間のお供にもなる電子書籍の半額セールを開催しました。2026年を通して特に注文が多かった作品ランキングをAmazon・Apple Books・Google Playブックスのストアごとに公開し、それぞれの作品を各ストアで年末年始期間中だけ50％オフにしています。ぜひこの機会にチェックお願いします。続きを読む...",
-      "url": "https://gigazine.net/news/20261227-ebook-year-end-sale/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-26T07:22:44+00:00",
-      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
-      "description": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-26T00:30:00+00:00",
-      "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
-      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
       "visual": "ai"
     },
     {
