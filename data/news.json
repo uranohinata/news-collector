@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-28T19:48:10.504429+00:00",
+  "updatedAt": "2026-12-29T02:46:32.799179+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-29T01:00:00+00:00",
+      "title": "氷はなぜあんなに滑りやすいのか？",
+      "description": "氷の上で足を滑らせると、踏ん張ろうとしてもなかなか止まれずに転んでしまうことがあります。ノルウェーのオスロ大学などの研究チームが氷の表面で起こる現象を分子レベルでシミュレーションした結果、氷の上をわずか1mmほど滑るだけで摩擦熱によって摩擦が大幅に減少し、さらに滑りやすくなることがわかりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261229-why-ice-is-so-slippery/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-29T00:00:00+00:00",
+      "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
+      "description": "GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-28T23:00:00+00:00",
+      "title": "「サメ」に関する4つのウソ・ホント",
+      "description": "映画『ジョーズ』の影響でサメは凶暴で危険だというイメージが世間に浸透していますが、危険ではあるものの、実はジョーズほど凶暴ではありません。このようなサメに関するよくある誤解を海洋学の専門家が解説しました。続きを読む...",
+      "url": "https://gigazine.net/news/20261229-shark-myths/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -94,26 +124,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T08:38:00+00:00",
-      "title": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
-      "description": "中国は人型ロボットの技術開発で先陣を切っており、人型ロボットの運動会を開催するなどして世界中の投資家の関心を引こうとしています。ところが、実世界で役に立つようなロボットはまだ数が少なく、乱立した企業の一部が倒産の危機に立たされていることが分かりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-china-humanoid-robot-bubble/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T08:21:00+00:00",
-      "title": "ガッツリ系だがわかめ風味が上回るエースコックの「タテロング わかめ番長 にんにくしょうゆ味ラーメン」試食レビュー",
-      "description": "エースコックの「わかめラーメン」シリーズの新商品「タテロング わかめ番長 にんにくしょうゆ味ラーメン」が2026年12月21日から登場したので食べてみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-acecook-wakame-bancho/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-28T07:53:46+00:00",
       "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
@@ -169,16 +179,6 @@
       "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
       "description": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T00:00:00+00:00",
-      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
-      "description": "ホテルやカフェの公衆Wi-FiにノートPCをつないで仕事をするときには通信の安全性が気になりますが、そんな時に役立つのが通信を暗号化できるVPNです。以前iPhoneとAndroidで使ってみた「AdGuard VPN」はWindowsやMacでも使用できるということで、今回はWindows版とMac版の使い方と広告をブロックするための設定をまとめました。続",
-      "url": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
       "visual": "ai"
     },
     {
