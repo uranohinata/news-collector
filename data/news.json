@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-29T10:29:40.230513+00:00",
+  "updatedAt": "2026-12-29T18:15:51.581429+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-29T14:00:00+00:00",
+      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+      "description": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenB",
+      "url": "https://gigazine.net/news/20261229-openbot/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-29T13:00:00+00:00",
+      "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+      "description": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。続きを読む...",
+      "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-29T11:00:00+00:00",
+      "title": "「明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦」試食レビュー、紅ショウガ風マヨと白いからしマヨの紅白マヨビームと紅白あげ玉でW紅白仕様",
+      "description": "明星食品のカップ焼そば「一平ちゃん夜店の焼そば」シリーズに年末向けの紅白仕様新商品『明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦』が2026年12月28日(月)から加わったので、さっそく買ってきて食べてみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261229-myojo-ippei-kouhaku-mayo/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-29T10:30:00+00:00",
+      "title": "2026年12月29日のヘッドラインニュース",
+      "description": "モンストアニメの新シリーズとして2027年冬から放送が始まる『メラ×デス 死神と僕の異常な恋』の第1話・第2話が2026年12月29日20時からYouTubeで先行配信されます。続きを読む...",
+      "url": "https://gigazine.net/news/20261229-headline/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -89,46 +129,6 @@
       "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
       "description": "GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。続きを読む...",
       "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T23:00:00+00:00",
-      "title": "「サメ」に関する4つのウソ・ホント",
-      "description": "映画『ジョーズ』の影響でサメは凶暴で危険だというイメージが世間に浸透していますが、危険ではあるものの、実はジョーズほど凶暴ではありません。このようなサメに関するよくある誤解を海洋学の専門家が解説しました。続きを読む...",
-      "url": "https://gigazine.net/news/20261229-shark-myths/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T14:00:00+00:00",
-      "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
-      "description": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキル",
-      "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T12:15:00+00:00",
-      "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-      "description": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-amazon-instinct/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-28T12:00:00+00:00",
-      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-      "description": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。続きを読む...",
-      "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
       "visual": "ai"
     },
     {
