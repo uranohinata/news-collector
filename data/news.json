@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2026-12-30T05:12:43.016656+00:00",
+  "updatedAt": "2026-12-30T13:01:54.925997+00:00",
   "articles": [
     {
       "category": "テクノロジー",
       "key": "technology",
       "source": "ITmedia NEWS",
-      "time": "2026-12-30T03:35:45+00:00",
+      "time": "2026-12-30T09:06:58+00:00",
+      "title": "EVで長距離帰省、普段は意識しない「帰省先の充電」 横浜⇔岡山の往復で実感した自宅充電の価値",
+      "description": "テスラ「Model 3」で横浜から岡山の実家まで往復約1300kmを走った筆者。道中や帰省先での充電、ハイブリッド車とのエネルギーコスト比較を通じて、EVで長距離移動する際の充電を考える。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-30T09:00:00+00:00",
+      "title": "AmazonのKindleストア・Apple Books・Google Playブックスで電子書籍を販売するための手順をまとめてみた、どのストアのUI・UXが優れているのか？",
+      "description": "GIGAZINEではAmazonのKindleストア、Apple Books、Google Playブックスでそれぞれ電子書籍を販売しています。各ストアで電子書籍を販売する際の手順を比較しながら解説してみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261230-ebook-store/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-30T07:35:00+00:00",
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "description": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-30T06:00:00+00:00",
+      "title": "「安易に動画をLog撮影するのはやめるべき」という主張、その理由とは？",
+      "description": "映像の明るさや色合いを撮影後に細かく調整できる「Log撮影」は、映画制作のみならず一般向けのデジタルカメラやスマートフォンでも利用できるようになっています。しかし、長年にわたって映像の色調整に携わってきたカラーリストのオリバー・ピーターズ氏が自身のブログで「Log撮影をやめよう」と題した記事を公開し、Log撮影を安易に選択することの問題点を指摘しています。続",
+      "url": "https://gigazine.net/news/20261230-stop-filming-in-log/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-30T05:12:48+00:00",
       "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
-      "description": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人として断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を",
+      "description": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
       "visual": "ai"
     },
@@ -114,36 +154,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-29T11:00:00+00:00",
-      "title": "「明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦」試食レビュー、紅ショウガ風マヨと白いからしマヨの紅白マヨビームと紅白あげ玉でW紅白仕様",
-      "description": "明星食品のカップ焼そば「一平ちゃん夜店の焼そば」シリーズに年末向けの紅白仕様新商品『明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦』が2026年12月28日(月)から加わったので、さっそく買ってきて食べてみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261229-myojo-ippei-kouhaku-mayo/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-29T10:30:00+00:00",
-      "title": "2026年12月29日のヘッドラインニュース",
-      "description": "モンストアニメの新シリーズとして2027年冬から放送が始まる『メラ×デス 死神と僕の異常な恋』の第1話・第2話が2026年12月29日20時からYouTubeで先行配信されます。続きを読む...",
-      "url": "https://gigazine.net/news/20261229-headline/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-29T10:00:00+00:00",
-      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-      "description": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策",
-      "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-29T08:12:13+00:00",
       "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
@@ -189,16 +199,6 @@
       "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査",
       "description": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-28T07:53:46+00:00",
-      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
-      "description": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
       "visual": "ai"
     },
     {
