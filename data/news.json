@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-29T23:51:54.912881+00:00",
+  "updatedAt": "2026-12-30T05:12:43.016656+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-30T03:35:45+00:00",
+      "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "description": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人として断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」などを手掛かりに、ファンとつながり続ける方法を",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-30T03:00:00+00:00",
+      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "description": "ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されているサイトのパスキーの普及状況と安全性を調査した研究報告だ。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-30T03:00:00+00:00",
+      "title": "ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる",
+      "description": "ウォーキングなどの適度な運動は、血糖値を調節するのに役立つことが示されています。新たな研究では、同じウォーキングでも一度にまとめて歩く場合と時間を細かく分ける場合で、血糖値への影響が異なることがわかりました。続きを読む...",
+      "url": "https://gigazine.net/news/20261230-several-short-walks-blood-sugar/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-30T01:00:00+00:00",
+      "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+      "description": "外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどうあるべきか。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-30T01:00:00+00:00",
+      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+      "description": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。続きを読む...",
+      "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-30T00:00:00+00:00",
+      "title": "「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ",
+      "description": "毎年年末に映画評論サイトのTC Candlerが発表する「世界で最も美しい顔トップ100」の2026年版が発表されました。2025年版では日本からTWICEのサナ(湊崎紗夏)、ミナ(名井南)、モデルの池田穂乃花、女優の大和田南那、MEOVVのアンナ(田中杏奈)、LE SSERAFIMのカズハが選出されていましたが、2026年版ではミナ、池田穂乃花、大和田南那",
+      "url": "https://gigazine.net/news/20261230-most-beautiful-faces-2026/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -84,41 +144,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-29T09:00:00+00:00",
-      "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
-      "description": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラリ",
-      "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-29T08:12:13+00:00",
       "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
       "description": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-29T08:00:00+00:00",
-      "title": "12個のキーにショートカットや文字入力を割り当てられるサンワサプライの片手デバイス「プログラマブルキーボード」レビュー",
-      "description": "サンワサプライの「プログラマブルキーボード(400-SKB085)」は12キーの青軸メカニカルキースイッチを搭載した小型キーボードで、各キーにキーボードショートカットやマウス操作、文字入力、アプリ起動などを割り当てることで、片手デバイスとして活用することができます。そんなプログラマブルキーボードをGIGAZINEのプレゼント企画用に提供してもらえたので、実際",
-      "url": "https://gigazine.net/news/20261229-programmable-key-400-skb085/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-29T05:48:00+00:00",
-      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-      "description": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
       "visual": "ai"
     },
     {
@@ -169,36 +199,6 @@
       "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
       "description": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-28T05:06:29+00:00",
-      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
-      "description": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-28T05:05:51+00:00",
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AI",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-28T04:31:46+00:00",
-      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
-      "description": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
       "visual": "ai"
     },
     {
