@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-31T08:22:32.047049+00:00",
+  "updatedAt": "2026-12-31T16:38:48.605853+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T15:00:00+00:00",
+      "title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
+      "description": "親愛なる読者の皆さま、あけましておめでとうございますー！2027年1月1日になりました！今年もGIGAZINEをなにとぞよろしくお願いします～！早速ですがGIGAZINE編集部もお年玉が欲しいので「Amazon欲しい物リスト」からなんか贈ってくれると編集長と愉快な仲間たちであるところの編集部員一同が新年からピコピコと小躍りして喜びます！GIGAZINE編集部",
+      "url": "https://gigazine.net/news/20270101-akeome-kotoyoro/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T14:00:00+00:00",
+      "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+      "description": "Aurora SiliconはApple Silicon搭載Mac(M1～M6・MacBook Neoなど)上でLinux(およびWindows)を動作させることを目的とするオープンソースプラットフォームであり、Macのハードウェア機能をLinux上で最大限に活用することを目指しています。続きを読む...",
+      "url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T12:30:00+00:00",
+      "title": "タイトーのアーケードゲームやガラケー向けゲームを3個まとめてNintendo Switchに移植した「レインボー★パラソルコレクション」プレイレビュー",
+      "description": "1987年にタイトーがリリースしたアーケードゲーム「レインボーアイランド」、1991年にタイトーが発売したPCエンジン用ゲーム「パラソルスター」、2003年にタイトーがフィーチャーフォン向けアプリとして配信した「スピカ☆アドベンチャー」の3タイトルを収録したNintendo Switch向けソフト「レインボー★パラソルコレクション」が2026年10月8日に登",
+      "url": "https://gigazine.net/news/20261231-rainbow-parasol/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T10:58:00+00:00",
+      "title": "GIGAZINEのX/旧Twitter・YouTube動画・全記事トップ10ランキング2026年バージョン",
+      "description": "まずはGIGAZINEの公式X/旧Twitterアカウントでヒットしたトップ10、1位から10位まではこんな感じ。続きを読む...",
+      "url": "https://gigazine.net/news/20261231-all-access-ranking/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T09:20:00+00:00",
+      "title": "お肉まみれのおせち「肉づくし重」を買ってきたので食べてみたよレビュー",
+      "description": "今回は「あんな野菜の煮染めみたいなの冷たいし美味しくないからイヤ」ということで「何がいいの？」と聞いたところ「ニク！にく！肉！」というリクエストが来たので、おせち料理「博多久松」で三段重おせち「肉づくし重」というのを注文してみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261231-oniku-osechi/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T08:49:00+00:00",
+      "title": "ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ",
+      "description": "LadybirdはChromeやFirefoxとは異なるエンジンを採用したウェブブラウザです。現地時間の2026年12月30日にWindows用のアルファテスト版が登場したので実際にインストールして使ってみました。続きを読む...",
+      "url": "https://gigazine.net/news/20261231-ladybird-windows/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -64,71 +124,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T00:00:00+00:00",
-      "title": "iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた",
-      "description": "スマートフォンにとって欠かせないアクセサリーのひとつとなったモバイルバッテリーですが、重くてかさばったり、容量が物足りなかったり、発火の恐れがあったりと、不満点が簡単に挙げられます。そんなモバイルバッテリーにありがちな欠点を解消してしまったのが、大阪に本社を置くデジタル機器メーカー・CIOの半固体モバイルバッテリーである「SMARTCOBY SLIMⅡ Wi",
-      "url": "https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T23:00:00+00:00",
-      "title": "泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる",
-      "description": "タイで新種のクモが発見され、泥を体にまとうという性質から日本の妖怪「泥田坊」にちなんで「Cryptothele dorotabo」と名付けられました。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T14:40:00+00:00",
-      "title": "月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画",
-      "description": "人工衛星を利用して地球上のどんな場所でもインターネットに接続できるようになる衛星インターネットサービス「Starlink」を提供するSpaceXが、月と地球を結ぶ「Lunarlink」を開発していることを明らかにしました。続きを読む...",
-      "url": "https://gigazine.net/news/20261230-spacex-lunarlink/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T14:00:00+00:00",
-      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "description": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロ",
-      "url": "https://gigazine.net/news/20261230-open-notebook/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-30T09:06:58+00:00",
       "title": "EVで長距離帰省、普段は意識しない「帰省先の充電」 横浜⇔岡山の往復で実感した自宅充電の価値",
       "description": "テスラ「Model 3」で横浜から岡山の実家まで往復約1300kmを走った筆者。道中や帰省先での充電、ハイブリッド車とのエネルギーコスト比較を通じて、EVで長距離移動する際の充電を考える。",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T09:00:00+00:00",
-      "title": "AmazonのKindleストア・Apple Books・Google Playブックスで電子書籍を販売するための手順をまとめてみた、どのストアのUI・UXが優れているのか？",
-      "description": "GIGAZINEではAmazonのKindleストア、Apple Books、Google Playブックスでそれぞれ電子書籍を販売しています。各ストアで電子書籍を販売する際の手順を比較しながら解説してみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261230-ebook-store/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T07:35:00+00:00",
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "description": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
       "visual": "ai"
     },
     {
