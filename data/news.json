@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T16:38:48.605853+00:00",
+  "updatedAt": "2026-12-31T22:28:58.617979+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T21:00:00+00:00",
+      "title": "Snapchatが未成年の安全を巡る訴訟で和解に合意、最大800億円を支払いへ",
+      "description": "子どもやティーンエイジャーによる利用を巡って複数の州・準州・地方の司法長官からなる超党派グループに訴えられていたSnapchat運営元のSnapが、39州・地方と和解に合意したことを発表しました。支払額は3億5000万ドル(約570億円)で、残りの州・準州も合意した場合は5億ドル(約810億円)に上るとのことです。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-snapchat-to-pay-in-social-media-settlement/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -109,16 +119,6 @@
       "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
       "description": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
       "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T01:00:00+00:00",
-      "title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
-      "description": "GIGAZINEの記事を電子化した書籍を対象に、「2026年で最もたくさん読まれた記事トップ100」がわかるランキングを作ってみました。Google検索の影響が大きい普段のアクセス解析記事と違い、Amazonならではのランキングとなっています。なお、集計期間は2026年1月1日～12月25日となっています。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/",
       "visual": "ai"
     },
     {
