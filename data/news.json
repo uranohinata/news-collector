@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-31T01:13:52.851824+00:00",
+  "updatedAt": "2026-12-31T08:22:32.047049+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T06:00:00+00:00",
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "description": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Go",
+      "url": "https://gigazine.net/news/20261231-crawl4ai/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T03:58:00+00:00",
+      "title": "年末ジャンボ宝くじ(第1134回全国自治宝くじ)の当せん番号一覧",
+      "description": "前回・2025年度年末ジャンボ宝くじ(第1082回全国自治宝くじ)の当選結果はこちら。続きを読む...",
+      "url": "https://gigazine.net/news/20261231-jumbo-takarakuji-1134/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-31T03:00:00+00:00",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "description": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T02:00:00+00:00",
+      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
+      "description": "AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。続きを読む...",
+      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "ITmedia NEWS",
+      "time": "2026-12-31T01:00:00+00:00",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "description": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -84,16 +134,6 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T06:00:00+00:00",
-      "title": "「安易に動画をLog撮影するのはやめるべき」という主張、その理由とは？",
-      "description": "映像の明るさや色合いを撮影後に細かく調整できる「Log撮影」は、映画制作のみならず一般向けのデジタルカメラやスマートフォンでも利用できるようになっています。しかし、長年にわたって映像の色調整に携わってきたカラーリストのオリバー・ピーターズ氏が自身のブログで「Log撮影をやめよう」と題した記事を公開し、Log撮影を安易に選択することの問題点を指摘しています。続",
-      "url": "https://gigazine.net/news/20261230-stop-filming-in-log/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-30T05:12:48+00:00",
       "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
@@ -114,31 +154,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T03:00:00+00:00",
-      "title": "ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる",
-      "description": "ウォーキングなどの適度な運動は、血糖値を調節するのに役立つことが示されています。新たな研究では、同じウォーキングでも一度にまとめて歩く場合と時間を細かく分ける場合で、血糖値への影響が異なることがわかりました。続きを読む...",
-      "url": "https://gigazine.net/news/20261230-several-short-walks-blood-sugar/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-30T01:00:00+00:00",
       "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
       "description": "外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどうあるべきか。",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-30T01:00:00+00:00",
-      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-      "description": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。続きを読む...",
-      "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
       "visual": "ai"
     },
     {
@@ -179,26 +199,6 @@
       "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
       "description": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-28T10:04:15+00:00",
-      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
-      "description": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "ITmedia NEWS",
-      "time": "2026-12-28T08:45:00+00:00",
-      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査",
-      "description": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
       "visual": "ai"
     },
     {
