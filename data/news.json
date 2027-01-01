@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T11:40:14.361188+00:00",
+  "updatedAt": "2027-01-01T19:30:03.585330+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-01T13:00:00+00:00",
+      "title": "世界石投げ選手権大会での不正行為スキャンダル",
+      "description": "スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-01T12:00:00+00:00",
+      "title": "「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選",
+      "description": "コーヒーには覚醒作用があるカフェインが含まれているため、飲むと目が覚めて集中力が高まることが知られています。ところが、コーヒーが体に及ぼす影響は覚醒作用だけではないとのことで、オーストラリアカトリック大学の栄養・食品科学科上級講師であるエマ・ベケット氏がコーヒーが体に及ぼす意外な影響を7つ紹介しています。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -79,26 +99,6 @@
       "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
       "description": "Aurora SiliconはApple Silicon搭載Mac(M1～M6・MacBook Neoなど)上でLinux(およびWindows)を動作させることを目的とするオープンソースプラットフォームであり、Macのハードウェア機能をLinux上で最大限に活用することを目指しています。続きを読む...",
       "url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T12:30:00+00:00",
-      "title": "タイトーのアーケードゲームやガラケー向けゲームを3個まとめてNintendo Switchに移植した「レインボー★パラソルコレクション」プレイレビュー",
-      "description": "1987年にタイトーがリリースしたアーケードゲーム「レインボーアイランド」、1991年にタイトーが発売したPCエンジン用ゲーム「パラソルスター」、2003年にタイトーがフィーチャーフォン向けアプリとして配信した「スピカ☆アドベンチャー」の3タイトルを収録したNintendo Switch向けソフト「レインボー★パラソルコレクション」が2026年10月8日に登",
-      "url": "https://gigazine.net/news/20261231-rainbow-parasol/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T10:58:00+00:00",
-      "title": "GIGAZINEのX/旧Twitter・YouTube動画・全記事トップ10ランキング2026年バージョン",
-      "description": "まずはGIGAZINEの公式X/旧Twitterアカウントでヒットしたトップ10、1位から10位まではこんな感じ。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-all-access-ranking/",
       "visual": "ai"
     },
     {
