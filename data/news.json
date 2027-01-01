@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T03:07:14.369112+00:00",
+  "updatedAt": "2027-01-01T11:40:14.361188+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-01T09:00:00+00:00",
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+      "description": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーター",
+      "url": "https://gigazine.net/news/20270101-9router/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-01T06:54:00+00:00",
+      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "description": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -79,26 +99,6 @@
       "title": "GIGAZINEのX/旧Twitter・YouTube動画・全記事トップ10ランキング2026年バージョン",
       "description": "まずはGIGAZINEの公式X/旧Twitterアカウントでヒットしたトップ10、1位から10位まではこんな感じ。続きを読む...",
       "url": "https://gigazine.net/news/20261231-all-access-ranking/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T09:20:00+00:00",
-      "title": "お肉まみれのおせち「肉づくし重」を買ってきたので食べてみたよレビュー",
-      "description": "今回は「あんな野菜の煮染めみたいなの冷たいし美味しくないからイヤ」ということで「何がいいの？」と聞いたところ「ニク！にく！肉！」というリクエストが来たので、おせち料理「博多久松」で三段重おせち「肉づくし重」というのを注文してみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-oniku-osechi/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T08:49:00+00:00",
-      "title": "ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ",
-      "description": "LadybirdはChromeやFirefoxとは異なるエンジンを採用したウェブブラウザです。現地時間の2026年12月30日にWindows用のアルファテスト版が登場したので実際にインストールして使ってみました。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-ladybird-windows/",
       "visual": "ai"
     },
     {
