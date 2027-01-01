@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-31T22:28:58.617979+00:00",
+  "updatedAt": "2027-01-01T03:07:14.369112+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-01T03:00:00+00:00",
+      "title": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに",
+      "description": "年末ジャンボ宝くじの当せん番号が発表され、「もし高額当選したら何にお金を使おうか」と夢をふくらませていた人もいるはず。カナダの宝くじ当選者を対象とした研究により、低所得者は当選金を消費に回し、高所得者は貯蓄や余暇の確保に充てる傾向があることが明らかになりました。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-01T00:00:00+00:00",
+      "title": "2026年発売のプレイすべきゲーム10選",
+      "description": "年末年始は大掃除をしたり、親戚や知り合いのあいさつ回りに出かけたりと、忙しく過ごしている人も少なくないはず。そんな忙しい時間が終わって、お家でのんびりタイムを過ごしている際にプレイしたい「2026年発売のゲーム」を、海外ゲームメディアのGame Informerが10個選出しています。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-top-ten-games-2026/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2026-12-31T23:00:00+00:00",
+      "title": "なぜ薬は苦いのか？",
+      "description": "「良薬は口に苦し」というように、薬が苦いのは古くからの常識のようなものです。技術が進んだ現代では薬の苦味をなくすこともできそうですが、できない理由があるとのこと。薬の専門家が詳しく解説しています。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-why-medicine-bitter/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -74,41 +104,11 @@
     {
       "category": "テクノロジー",
       "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T06:00:00+00:00",
-      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
-      "description": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Go",
-      "url": "https://gigazine.net/news/20261231-crawl4ai/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T03:58:00+00:00",
-      "title": "年末ジャンボ宝くじ(第1134回全国自治宝くじ)の当せん番号一覧",
-      "description": "前回・2025年度年末ジャンボ宝くじ(第1082回全国自治宝くじ)の当選結果はこちら。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-jumbo-takarakuji-1134/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
       "source": "ITmedia NEWS",
       "time": "2026-12-31T03:00:00+00:00",
       "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
       "description": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
       "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T02:00:00+00:00",
-      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
-      "description": "AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。続きを読む...",
-      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
       "visual": "ai"
     },
     {
