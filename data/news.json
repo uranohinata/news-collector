@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2027-01-02T07:32:48.811832+00:00",
+  "updatedAt": "2027-01-02T15:08:15.558163+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T14:00:00+00:00",
+      "title": "Cookieの同意を求めるボタンで「すべて拒否」を押してもトラッキングが停止しないサイトが山ほどある実態が調査で発覚",
+      "description": "セキュリティ・プライバシー対策のチェックツールを公開するOpenDingoは、2026年11月から12月にかけてEU域内の4万215のウェブサイトを対象に、トラッキング・レガシーコード・基本的なセキュリティ設定に関する包括的な調査を実施しました。その結果、多くのウェブサイトでユーザーの同意を得ずにトラッキングが行われている実態が明らかになりました。続きを読む",
+      "url": "https://gigazine.net/news/20270102-reject-all-didnt-stop-tracking/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T13:00:00+00:00",
+      "title": "「部屋の中に銃があるだけ」で認知機能に悪影響が及ぶ可能性",
+      "description": "銃社会のアメリカでは銃器による事件や事故が多発しており、2023年だけで約4万7000人が銃器による負傷で死亡しています。「部屋の中に銃が置いてある状況」で注意力を調べる認知機能テストを行った研究により、近くに銃が置いてあるだけで注意力が低下する可能性があるとわかりました。続きを読む...",
+      "url": "https://gigazine.net/news/20270102-gun-in-the-room-cognitive-effect/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T10:07:00+00:00",
+      "title": "Claudeのチャットタイトルや位置情報が外部企業に2年以上にわたって誤送信されていたことが判明",
+      "description": "AnthropicがClaudeの「チャットタイトル」「ページアドレス」「位置情報」を外部企業のSiftに誤送信していたことを明らかにしました。続きを読む...",
+      "url": "https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T10:00:00+00:00",
+      "title": "あなたの子どもはオープンソースAIのハッカーですか？",
+      "description": "AIを取り巻く現代の問題を風刺した、「子どもがオープンソースAIハッカーになる兆候」をまとめた「Is your son an open source AI hacker？(あなたの息子はオープンソースAIのハッカーですか？)」というサイトが話題を集めています。続きを読む...",
+      "url": "https://gigazine.net/news/20270102-opensource-ai-hacker/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T09:08:00+00:00",
+      "title": "動画を入力するだけで3Dモデルを作れるAIシステム「SceneAnything」をNVIDIAが発表、Blenderで編集可能で人間や景色や動くものにも対応",
+      "description": "NVIDIAが3Dシーン作成用のAIシステム「SceneAnything」を発表しました。動画を入力することで風景や人物などをBlenderで操作可能な3Dモデルに変換することが可能です。続きを読む...",
+      "url": "https://gigazine.net/news/20270102-nvidia-3d-sceneanything/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T09:00:00+00:00",
+      "title": "無料でAmazon S3互換の分散ファイルシステムを構築できる「SeaweedFS」、Dockerでセルフホスト可能",
+      "description": "データ保存先として定番のクラウドストレージAmazon S3ですがコストやセキュリティ面から開発環境や自社サーバーに同等の仕組みを用意したい場面があります。そこで、Dockerを使ってAmazon S3互換の分散ファイルシステムを手軽にセルフホストでき、大量の小さなファイルも高速に扱える無料のオープンソースソフトが「SeaweedFS」です。続きを読む...",
+      "url": "https://gigazine.net/news/20270102-seaweedfs/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -49,66 +109,6 @@
       "title": "世界石投げ選手権大会での不正行為スキャンダル",
       "description": "スコットランド西部のイースデール島で開催される世界ストーンスキミング選手権はユニークな競技として知られていますが、近年発生した不正疑惑でも注目を集めています。続きを読む...",
       "url": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2027-01-01T12:00:00+00:00",
-      "title": "「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選",
-      "description": "コーヒーには覚醒作用があるカフェインが含まれているため、飲むと目が覚めて集中力が高まることが知られています。ところが、コーヒーが体に及ぼす影響は覚醒作用だけではないとのことで、オーストラリアカトリック大学の栄養・食品科学科上級講師であるエマ・ベケット氏がコーヒーが体に及ぼす意外な影響を7つ紹介しています。続きを読む...",
-      "url": "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2027-01-01T09:00:00+00:00",
-      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
-      "description": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーター",
-      "url": "https://gigazine.net/news/20270101-9router/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2027-01-01T06:54:00+00:00",
-      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
-      "description": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。続きを読む...",
-      "url": "https://gigazine.net/news/20270101-grok-5-beta/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2027-01-01T03:00:00+00:00",
-      "title": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに",
-      "description": "年末ジャンボ宝くじの当せん番号が発表され、「もし高額当選したら何にお金を使おうか」と夢をふくらませていた人もいるはず。カナダの宝くじ当選者を対象とした研究により、低所得者は当選金を消費に回し、高所得者は貯蓄や余暇の確保に充てる傾向があることが明らかになりました。続きを読む...",
-      "url": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2027-01-01T00:00:00+00:00",
-      "title": "2026年発売のプレイすべきゲーム10選",
-      "description": "年末年始は大掃除をしたり、親戚や知り合いのあいさつ回りに出かけたりと、忙しく過ごしている人も少なくないはず。そんな忙しい時間が終わって、お家でのんびりタイムを過ごしている際にプレイしたい「2026年発売のゲーム」を、海外ゲームメディアのGame Informerが10個選出しています。続きを読む...",
-      "url": "https://gigazine.net/news/20270101-top-ten-games-2026/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T23:00:00+00:00",
-      "title": "なぜ薬は苦いのか？",
-      "description": "「良薬は口に苦し」というように、薬が苦いのは古くからの常識のようなものです。技術が進んだ現代では薬の苦味をなくすこともできそうですが、できない理由があるとのこと。薬の専門家が詳しく解説しています。続きを読む...",
-      "url": "https://gigazine.net/news/20270101-why-medicine-bitter/",
       "visual": "ai"
     },
     {
