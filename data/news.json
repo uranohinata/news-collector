@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T00:54:53.117613+00:00",
+  "updatedAt": "2027-01-02T07:32:48.811832+00:00",
   "articles": [
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T07:12:00+00:00",
+      "title": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か",
+      "description": "AIボイスレコーダーの「Plaud」が、不正アクセスにより一部録音データが流出した可能性があると発表しました。続きを読む...",
+      "url": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
+      "visual": "ai"
+    },
+    {
+      "category": "テクノロジー",
+      "key": "technology",
+      "source": "GIGAZINE",
+      "time": "2027-01-02T01:00:00+00:00",
+      "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
+      "description": "エレコムが1988年に発売した卵型のマウス「EGG MOUSE(エッグマウス)」の2026年モデルが登場しました。新しいEGG MOUSEはシリコン製のカバーを交換して見た目を変えられるほか、最大3台のデバイスとペアリングできるBluetooth接続の静音マウスになっています。GIGAZINE冬のプレゼント企画で提供してもらったので、実際にどんなマウスなのか",
+      "url": "https://gigazine.net/news/20270102-elecom-egg-mouse/",
+      "visual": "ai"
+    },
     {
       "category": "テクノロジー",
       "key": "technology",
@@ -89,26 +109,6 @@
       "title": "なぜ薬は苦いのか？",
       "description": "「良薬は口に苦し」というように、薬が苦いのは古くからの常識のようなものです。技術が進んだ現代では薬の苦味をなくすこともできそうですが、できない理由があるとのこと。薬の専門家が詳しく解説しています。続きを読む...",
       "url": "https://gigazine.net/news/20270101-why-medicine-bitter/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T21:00:00+00:00",
-      "title": "Snapchatが未成年の安全を巡る訴訟で和解に合意、最大800億円を支払いへ",
-      "description": "子どもやティーンエイジャーによる利用を巡って複数の州・準州・地方の司法長官からなる超党派グループに訴えられていたSnapchat運営元のSnapが、39州・地方と和解に合意したことを発表しました。支払額は3億5000万ドル(約570億円)で、残りの州・準州も合意した場合は5億ドル(約810億円)に上るとのことです。続きを読む...",
-      "url": "https://gigazine.net/news/20270101-snapchat-to-pay-in-social-media-settlement/",
-      "visual": "ai"
-    },
-    {
-      "category": "テクノロジー",
-      "key": "technology",
-      "source": "GIGAZINE",
-      "time": "2026-12-31T15:00:00+00:00",
-      "title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
-      "description": "親愛なる読者の皆さま、あけましておめでとうございますー！2027年1月1日になりました！今年もGIGAZINEをなにとぞよろしくお願いします～！早速ですがGIGAZINE編集部もお年玉が欲しいので「Amazon欲しい物リスト」からなんか贈ってくれると編集長と愉快な仲間たちであるところの編集部員一同が新年からピコピコと小躍りして喜びます！GIGAZINE編集部",
-      "url": "https://gigazine.net/news/20270101-akeome-kotoyoro/",
       "visual": "ai"
     },
     {
